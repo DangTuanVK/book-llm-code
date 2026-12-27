@@ -1,0 +1,20 @@
+c = 1, điểm ở token ngay trước = 0.5
+   vị trí 0 trọng số [1.0]
+   vị trí 1 trọng số [0.622, 0.378]
+   vị trí 2 trọng số [0.274, 0.452, 0.274]
+   vị trí 3 trọng số [0.215, 0.215, 0.355, 0.215]
+c = 2, điểm ở token ngay trước = 2
+   vị trí 0 trọng số [1.0]
+   vị trí 1 trọng số [0.881, 0.119]
+   vị trí 2 trọng số [0.107, 0.787, 0.107]
+   vị trí 3 trọng số [0.096, 0.096, 0.711, 0.096]
+c = 3, điểm ở token ngay trước = 4.5
+   vị trí 0 trọng số [1.0]
+   vị trí 1 trọng số [0.989, 0.011]
+   vị trí 2 trọng số [0.011, 0.978, 0.011]
+   vị trí 3 trọng số [0.011, 0.011, 0.968, 0.011]
+c = 4, điểm ở token ngay trước = 8
+   vị trí 0 trọng số [1.0]
+   vị trí 1 trọng số [1.0, 0.0]
+   vị trí 2 trọng số [0.0, 0.999, 0.0]
+   vị trí 3 trọng số [0.0, 0.0, 0.999, 0.0]

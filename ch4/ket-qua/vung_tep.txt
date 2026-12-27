@@ -1,0 +1,10 @@
+tensor 911 cặp khóa 70 | đầu tệp 24 byte
+metadata 10948084 byte; lớn nhất: [(5086413, 'tokenizer.ggml.merges'), (4853403, 'tokenizer.ggml.tokens'), (993329, 'tokenizer.ggml.token_type'), (11416, 'tokenizer.chat_template')] | còn lại 14939
+bảng tensor 58440 byte, kết thúc ở 11006548 | đệm 12 | dữ liệu từ 11006560
+mọi tensor căn 32 byte: True | khe giữa hai tensor: {0} | cuối tensor cuối 23664328800 = kích thước tệp 23664328800
+('blk.0.ffn_gate_inp.weight', [2048, 256], 0, 0) 2097152 byte
+('blk.0.ffn_gate_inp_shexp.weight', [2048], 0, 2097152) 8192 byte
+('blk.0.hc_attn_down_inject.weight', [8192, 260], 8, 2105344) 2263040 byte
+('output.weight', [2048, 248320], 8, 22763343360) 540344320 byte
+('token_embd.weight', [2048, 248320], 13, 23303687680) 349634560 byte
+hàng 169833 dài 1408 byte ở 23553819104 = trang 5750444 độ lệch 480 -> đến 5750444 1887

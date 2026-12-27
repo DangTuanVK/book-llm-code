@@ -1,0 +1,6 @@
+nguyên bản               L = 2.3662, tăng +0.0000 ± 0.0000
+bỏ MLP                   L = 2.4242, tăng +0.0580 ± 0.0107
+bỏ ReLU                  L = 9.4508, tăng +7.0846 ± 0.1214
+bỏ kết nối dư của MLP    L = 2.8933, tăng +0.5272 ± 0.0296
+bỏ RMSNorm trước MLP     L = 2.3670, tăng +0.0009 ± 0.0008
+tỉ lệ nơ-ron bằng 0 sau ReLU: 0.879

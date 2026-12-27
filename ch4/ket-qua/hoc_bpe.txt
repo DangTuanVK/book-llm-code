@@ -1,0 +1,32 @@
+đoạn học 400 đoạn thử 88 mảnh khác nhau 4412
+    0 quy tắc: học 6.007 token/từ, thử 6.027
+      hạng  0: '\\xe1' + '\\xbb' -> '\\xe1\\xbb'  (14636 lần)
+      hạng  1: '\\xe1' + '\\xba' -> '\\xe1\\xba'  (7709 lần)
+      hạng  2: 'n' + 'g' -> 'ng'  (6859 lần)
+      hạng  3: '_' + 't' -> '_t'  (6546 lần)
+      hạng  4: '_' + 'c' -> '_c'  (5033 lần)
+      hạng  5: '_' + '\\xc4' -> '_\\xc4'  (4071 lần)
+      hạng  6: '_\\xc4' + '\\x91' -> '_đ'  (3796 lần)
+      hạng  7: '\\xc3' + '\\xa0' -> 'à'  (3464 lần)
+      hạng  8: 'n' + 'h' -> 'nh'  (3300 lần)
+      hạng  9: '_' + 'v' -> '_v'  (2850 lần)
+   10 quy tắc: học 4.709 token/từ, thử 4.748
+      hạng 10: '\\xc6' + '\\xb0' -> 'ư'  (2531 lần)
+      hạng 11: '_t' + 'h' -> '_th'  (2486 lần)
+      hạng 12: '\\xc3' + '\\xa1' -> 'á'  (2193 lần)
+      hạng 13: '_' + 'h' -> '_h'  (2191 lần)
+      hạng 14: '_' + 'l' -> '_l'  (2126 lần)
+      hạng 15: '_' + 'b' -> '_b'  (1902 lần)
+      hạng 16: '_' + 'k' -> '_k'  (1860 lần)
+      hạng 17: 'ư' + '\\xe1\\xbb' -> 'ư\\xe1\\xbb'  (1849 lần)
+      hạng 18: 'i' + '\\xe1\\xbb' -> 'i\\xe1\\xbb'  (1687 lần)
+      hạng 19: '_' + 'nh' -> '_nh'  (1668 lần)
+      hạng 20: '_t' + 'r' -> '_tr'  (1608 lần)
+      hạng 21: '_' + 'm' -> '_m'  (1575 lần)
+      hạng 22: '_c' + 'h' -> '_ch'  (1565 lần)
+      hạng 23: '\\xe1\\xba' + '\\xbf' -> 'ế'  (1489 lần)
+   30 quy tắc: học 3.932 token/từ, thử 4.008
+  100 quy tắc: học 2.939 token/từ, thử 3.067
+  300 quy tắc: học 2.153 token/từ, thử 2.303
+ 1000 quy tắc: học 1.502 token/từ, thử 1.658
+ 2000 quy tắc: học 1.292 token/từ, thử 1.427

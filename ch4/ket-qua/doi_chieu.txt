@@ -1,0 +1,15 @@
+ngữ liệu        đoạn  token py token dee  token lc  py = lc py = dee
+Anh              488     48048     48048     48048      488      488
+Việt NFC         488     62453     62453     62453      488      488
+Việt NFD         488    211799    211810    211799      488      477
+câu khó           12        81        81        81       12       11
+NFD, quy tắc cũ không có nhóm M: bản Python trùng dee ở 488 đoạn
+
+Câu khó có kết quả khác nhau:
+'số ½ và x²' 
+  py  s|ố| |½| và| x|² 
+  dee s|ố| \xc2|\xbd| và| x|² 
+  lc  s|ố| |½| và| x|²
+
+loại token: {1: 248044, 3: 33, 5: 243}
+token thường không phải UTF-8 trọn vẹn: 944 | là một mảnh nhưng ghép không ra chính nó: 201 ['俱乐部', '毛泽东', '学一做', '全心全意为', '承担一切因您的行为而', '加拿大', '新加坡', '各种各样的']

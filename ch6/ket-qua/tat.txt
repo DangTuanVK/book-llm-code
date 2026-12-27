@@ -1,0 +1,12 @@
+goc           2040 token  CE 2.9947  đổi +0.0000 ± 0.0000  en 2.9872 vi 3.0022
+kiem          2040 token  CE 2.9947  đổi +0.0000 ± 0.0000  en 2.9872 vi 3.0022
+lambda_1      2040 token  CE 16.4737  đổi +13.4790 ± 0.1241  en 14.1715 vi 18.7758
+lambda_tinh   2040 token  CE 3.4335  đổi +0.4388 ± 0.0396  en 3.3009 vi 3.5662
+cong_tinh     2040 token  CE 6.1425  đổi +3.1478 ± 0.0750  en 5.5768 vi 6.7082
+tinh          2040 token  CE 6.9817  đổi +3.9870 ± 0.0827  en 6.4230 vi 7.5404
+cong_nhanh    2040 token  CE 13.5683  đổi +10.5736 ± 0.0908  en 13.5380 vi 13.5986
+trung_binh    2040 token  CE 17.6937  đổi +14.6991 ± 0.1144  en 16.9794 vi 18.4081
+bo_nhanh_0    2040 token  CE 4.6429  đổi +1.6482 ± 0.0495  en 4.1616 vi 5.1243
+bo_nhanh_1    2040 token  CE 5.8192  đổi +2.8245 ± 0.0715  en 5.5386 vi 6.0998
+bo_nhanh_2    2040 token  CE 4.1891  đổi +1.1944 ± 0.0505  en 4.2062 vi 4.1721
+bo_nhanh_3    2040 token  CE 11.4559  đổi +8.4612 ± 0.0807  en 10.5703 vi 12.3416

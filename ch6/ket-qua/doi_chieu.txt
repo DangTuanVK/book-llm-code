@@ -1,0 +1,12 @@
+k=0: |gamma GGUF - (1 + w)| lớn nhất 0.0e+00, gamma từ -5.500 đến 14.000
+k=1: |gamma GGUF - (1 + w)| lớn nhất 0.0e+00, gamma từ -0.602 đến 2.812
+k=39: |gamma GGUF - (1 + w)| lớn nhất 0.0e+00, gamma từ -0.250 đến 3.047
+k=40: |gamma GGUF - (1 + w)| lớn nhất 0.0e+00, gamma từ 0.102 đến 3.453
+k=79: |gamma GGUF - (1 + w)| lớn nhất 0.0e+00, gamma từ 0.137 đến 7.781
+k=80: |gamma GGUF - (1 + w)| lớn nhất 0.0e+00, gamma từ 0.465 đến 11.125
+k=0, 40 token: SNR của x 35.85 dB, lệch lớn nhất của lambda 0.0003
+k=1, 40 token: SNR của x 36.61 dB, lệch lớn nhất của lambda 0.0023
+k=39, 40 token: SNR của x 38.75 dB, lệch lớn nhất của lambda 0.0050
+k=40, 40 token: SNR của x 45.43 dB, lệch lớn nhất của lambda 0.0029
+k=79, 40 token: SNR của x 43.17 dB, lệch lớn nhất của lambda 0.0151
+k=80, 40 token: SNR của x 52.94 dB, lệch lớn nhất của lambda 0.0000

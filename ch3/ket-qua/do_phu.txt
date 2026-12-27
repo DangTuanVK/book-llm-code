@@ -1,0 +1,6 @@
+  46 token: thường trú 10.8 GB, chuyên gia 8.0 GB = 40%; nếu chọn đều ngẫu nhiên 77%
+  55 token: thường trú 11.6 GB, chuyên gia 8.7 GB = 43%; nếu chọn đều ngẫu nhiên 83%
+  75 token: thường trú 12.6 GB, chuyên gia 9.7 GB = 48%; nếu chọn đều ngẫu nhiên 91%
+ 145 token: thường trú 14.5 GB, chuyên gia 11.6 GB = 58%; nếu chọn đều ngẫu nhiên 99%
+ 345 token: thường trú 16.9 GB, chuyên gia 14.1 GB = 70%; nếu chọn đều ngẫu nhiên 100%
+ 645 token: thường trú 18.1 GB, chuyên gia 15.3 GB = 76%; nếu chọn đều ngẫu nhiên 100%

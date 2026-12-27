@@ -1,0 +1,2 @@
+4303 token; bigram 2.4644; bigram theo vị trí 2.2383 (đếm trên toàn tập, gồm cả mẫu)
+độ lớn (căn trung bình bình phương) của đầu ra attention: trung bình 0.184; của phần dư: 1,000

@@ -1,0 +1,7 @@
+đọc phần đầu bằng Python: 0.39 s, vùng dữ liệu bắt đầu ở byte 11006560
+output.weight: chiều [2048, 248320], kiểu 8, từ byte 22774349920, dài 540344320 byte = 540.3 MB, 131920 trang
+mmap cả tệp 23.66 GB: 23 us, VmRSS 61.4 MiB
+1. chưa có trong page cache           982.10 ms      0.55 GB/s  lỗi trang nhẹ    8311  nặng    259  VmRSS    61.4 ->   577.3 MiB
+2. đọc lại, trang đã gắn                1.44 ms    376.15 GB/s  lỗi trang nhẹ      41  nặng      0  VmRSS   577.3 ->   577.4 MiB
+mmap cả tệp 23.66 GB: 16 us, VmRSS 62.0 MiB
+3. ánh xạ mới, có trong page cache     15.74 ms     34.32 GB/s  lỗi trang nhẹ    8279  nặng      0  VmRSS    62.0 ->   577.4 MiB

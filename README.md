@@ -1,0 +1,29 @@
+# Mã nguồn của sách "Suy luận LLM chuyên sâu"
+
+Mã ví dụ đi kèm sách **Suy luận LLM chuyên sâu** (TS. Đặng Minh Tuấn). Các con số, bảng và kết quả in trong sách
+do các chương trình ở đây sinh ra; đầu ra gốc lưu ở `chN/ket-qua/`. Trong sách, đường dẫn bắt đầu bằng `code/`
+tính từ thư mục gốc của kho sách. Sách đang được viết, nên kho này được bổ sung theo từng chương.
+
+| Thư mục | Nội dung |
+|---|---|
+| `chung/` | Huấn luyện microGPT và lấy các hàm suy luận, dùng cho chương 1, 2 |
+| `ch1/`, `ch2/` | Embedding, attention, hàm GPT, lấy mẫu (Python thuần) |
+| `ch3/` | Đếm byte, đo băng thông và thời gian của engine |
+| `ch4/` | Tệp GGUF, BPE, tokenizer tiếng Việt |
+| `ch5/` | Lượng tử hóa: giải nén, sai số, tích vô hướng |
+| `ch6/` | Gated Residual: theo dõi bốn nhánh dư, thay từng thành phần, đo tốc độ |
+| `phuluc/` | Kiểm mã trích và dựng một chương (cần kho sách) |
+
+## Chuẩn bị
+
+- Python 3.11, chỉ dùng thư viện chuẩn trừ khi đầu tệp ghi khác. Chương trình C++ cần GCC 13 và CPU có AVX-512 VNNI.
+- Mã nguồn được phân tích đặt ở `../code-llm/`, đúng commit trong `VERSIONS.md`; `microgpt.py` ở `../code-llm/microgpt/`
+  hoặc đặt biến `MICROGPT`.
+- Chương 3 đến 6 cần mô hình Qwen4-35B-A3B dạng GGUF. Các script nhận đường dẫn qua tham số; `LC` là thư mục llama.cpp đã build.
+- Ngữ liệu của chương 4 và 6 là Belebele (`facebook/belebele` trên Hugging Face, giấy phép CC BY-SA 4.0): lưu hai tệp
+  `eng_Latn` và `vie_Latn` thành `ch4/du-lieu/bel_en.jsonl` và `bel_vi.jsonl`. Dữ liệu này không nằm trong kho.
+
+## Giấy phép
+
+MIT, xem `LICENSE`. `ch4/va_loc_tu_vung.patch` sửa mã của dynamic-engram-engine (Apache License 2.0) và theo giấy phép của
+dự án đó. Chương trình của sách gọi thư viện của các dự án ở `VERSIONS.md` nhưng không chép mã của chúng.

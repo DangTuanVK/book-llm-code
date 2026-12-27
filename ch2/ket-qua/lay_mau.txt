@@ -1,0 +1,19 @@
+logit: n 1.917, hết 1.329, r 0.854, h 0.436, l 0.324, i 0.015, y -0.032, s -0.356
+T = 0.25: n 0.897, hết 0.085, r 0.013, h 0.002, l 0.002, i 0.000 | entropy 0.396, số token hiệu dụng 1.5
+T = 0.5: n 0.621, hết 0.191, r 0.074, h 0.032, l 0.026, i 0.014 | entropy 1.292, số token hiệu dụng 3.6
+T = 1.0: n 0.298, hết 0.166, r 0.103, h 0.068, l 0.061, i 0.045 | entropy 2.413, số token hiệu dụng 11.2
+T = 1.5: n 0.184, hết 0.125, r 0.091, h 0.069, l 0.064, i 0.052 | entropy 2.830, số token hiệu dụng 16.9
+T = 2.0: n 0.135, hết 0.101, r 0.079, h 0.064, l 0.061, i 0.052 | entropy 3.010, số token hiệu dụng 20.3
+top-k = 3: n 0.526, hết 0.292, r 0.182 (tổng gốc 0.567)
+top-p = 0,8: giữ 8 token, tổng 0.813: n 0.367, hết 0.204, r 0.127, h 0.083, l 0.075, i 0.055, y 0.052, s 0.038
+tổng tích lũy theo mã token (cho lấy mẫu nghịch đảo), T = 1:
+   h [0.097; 0.165)
+   l [0.220; 0.281)
+   n [0.296; 0.594)
+   r [0.605; 0.708)
+   hết [0.834; 1.000)
+nhiệt độ 0, hai lần: anan anan
+T = 0.25: khác nhau 118/300, có trong dữ liệu 195/300, dài trung bình 4.7; ví dụ: anale, anah, anan, arian, manah, anala
+T = 0.5: khác nhau 289/300, có trong dữ liệu 90/300, dài trung bình 5.1; ví dụ: ariden, mabya, ania, sabi, danan, jaman
+T = 1.0: khác nhau 300/300, có trong dữ liệu 26/300, dài trung bình 5.7; ví dụ: asrent, rabyi, amok, tabl, icgalirnim, eatlla
+T = 1.5: khác nhau 296/300, có trong dữ liệu 7/300, dài trung bình 6.3; ví dụ: cssenn, sabylyawuh, vaan, jalahnthih, favioh, takor

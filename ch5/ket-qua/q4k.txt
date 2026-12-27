@@ -1,0 +1,2 @@
+200 khối, SNR (dB): min-max 21.86; tìm bước, trọng số đều 22.71; tìm bước, trọng số của ggml 22.65
+so với ggml: SNR 22.65; 177/200 khối trùng cả 144 byte, 241 trên 28800 byte khác nhau

@@ -1,0 +1,6 @@
+Startup: 0.59 s (GGUF 0.22 s + load 0.37 s) | VmRSS: 920.5 MiB | Threads ctx 47/2048 | VmRSS 10333 MiB gen 1
+Startup: 0.59 s (GGUF 0.22 s + load 0.37 s) | VmRSS: 920.6 MiB | Threads ctx 56/2048 | VmRSS 11027 MiB gen 10
+Startup: 0.59 s (GGUF 0.22 s + load 0.37 s) | VmRSS: 920.7 MiB | Threads ctx 76/2048 | VmRSS 11977 MiB gen 30
+Startup: 0.60 s (GGUF 0.23 s + load 0.37 s) | VmRSS: 920.4 MiB | Threads ctx 146/2048 | VmRSS 13795 MiB gen 100
+Startup: 0.59 s (GGUF 0.22 s + load 0.37 s) | VmRSS: 920.5 MiB | Threads ctx 346/2048 | VmRSS 16163 MiB gen 300
+Startup: 0.59 s (GGUF 0.22 s + load 0.37 s) | VmRSS: 920.3 MiB | Threads ctx 646/2048 | VmRSS 17282 MiB gen 600

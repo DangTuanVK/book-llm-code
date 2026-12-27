@@ -1,0 +1,7 @@
+ gốc bit: SNR    inf dB, cross-entropy 2.3662 (tăng +0.0000), token đứng đầu giống bản gốc 100.0%
+   8 bit: SNR  46.15 dB, cross-entropy 2.3664 (tăng +0.0003), token đứng đầu giống bản gốc 99.6%
+   6 bit: SNR  33.92 dB, cross-entropy 2.3674 (tăng +0.0012), token đứng đầu giống bản gốc 98.8%
+   5 bit: SNR  27.42 dB, cross-entropy 2.3652 (tăng -0.0010), token đứng đầu giống bản gốc 97.5%
+   4 bit: SNR  20.96 dB, cross-entropy 2.3674 (tăng +0.0013), token đứng đầu giống bản gốc 94.0%
+   3 bit: SNR  13.51 dB, cross-entropy 2.3876 (tăng +0.0215), token đứng đầu giống bản gốc 86.0%
+   2 bit: SNR   4.30 dB, cross-entropy 2.5752 (tăng +0.2091), token đứng đầu giống bản gốc 57.1%

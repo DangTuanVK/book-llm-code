@@ -1,0 +1,11 @@
+201 mảnh có token riêng mà ghép không tới: llama.cpp cho đúng 1 token ở 201, dee ở 0
+  chữ Latinh trong số này: ['anjutnya', ' çeşit', ' penerb', ' giurid', 'yarakat', ' terdapat', ' Negeri', ' selanjutnya', ' obchod', ' Selanjutnya', ' dikkat', ' Kaffee', ' çeşitli', ' derrota', ' seputar', ' accesorios', ' möglicherweise', ' penerbangan', ' Japón', ' penerapan']
+mảnh dài 1000 ký tự (1300 byte), 400 token, trùng nhau True: dee 2.51362 ms, llama.cpp 0.222168 ms
+mảnh dài 2000 ký tự (2600 byte), 800 token, trùng nhau True: dee 9.95449 ms, llama.cpp 0.405841 ms
+mảnh dài 4000 ký tự (5200 byte), 1600 token, trùng nhau True: dee 39.638 ms, llama.cpp 0.809557 ms
+mảnh dài 8000 ký tự (10400 byte), 3200 token, trùng nhau True: dee 158.462 ms, llama.cpp 1.56824 ms
+488 đoạn tiếng Việt:
+  dee lan 1: 322461 byte, 62453 token, 7.8311 ms, 41.177 MB/s
+  dee lan 2: 322461 byte, 62453 token, 4.30395 ms, 74.9221 MB/s
+  llama.cpp 19.4818 ms
+Gemma 4: token Anh, Việt NFC, Việt NFD = [47470, 64634, 144996] tỉ số Việt/Anh 1.362 NFD/NFC 2.243

@@ -1,0 +1,2 @@
+vi_goc_1.log: 633 ký tự, 116 từ, chữ thuộc nhóm bị chặn 0, chữ có dấu khác 29, ký tự hỏng 0; 
+vi_va_1.log: 683 ký tự, 129 từ, chữ thuộc nhóm bị chặn 51, chữ có dấu khác 48, ký tự hỏng 0; ớộớệữệưộướạư

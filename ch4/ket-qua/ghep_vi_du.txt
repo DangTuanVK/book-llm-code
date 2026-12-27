@@ -1,0 +1,160 @@
+
+' tokenizer': 10 ký tự, 10 byte: 20 74 6F 6B 65 6E 69 7A 65 72
+   bắt đầu         Ġ | t | o | k | e | n | i | z | e | r
+   hạng      3 tại 0 Ġt | o | k | e | n | i | z | e | r
+   hạng      5 tại 7 Ġt | o | k | e | n | i | z | er
+   hạng     12 tại 3 Ġt | o | k | en | i | z | er
+   hạng     54 tại 0 Ġto | k | en | i | z | er
+   hạng    185 tại 3 Ġto | k | en | iz | er
+   hạng   2369 tại 1 Ġto | ken | iz | er
+   hạng   2779 tại 2 Ġto | ken | izer
+   hạng   3561 tại 0 Ġtoken | izer
+   hạng  44168 tại 0 Ġtokenizer
+   mã: [44424] [b' tokenizer']
+
+' nghiên': 7 ký tự, 8 byte: 20 6E 67 68 69 C3 AA 6E
+   bắt đầu         Ġ | n | g | h | i | Ã | ª | n
+   hạng     51 tại 0 Ġn | g | h | i | Ã | ª | n
+   hạng    584 tại 1 Ġn | gh | i | Ã | ª | n
+   hạng   5069 tại 3 Ġn | gh | i | Ãª | n
+   hạng  25898 tại 3 Ġn | gh | i | Ãªn
+   hạng  72263 tại 1 Ġn | ghi | Ãªn
+   hạng 149727 tại 0 Ġnghi | Ãªn
+   hạng 171051 tại 0 ĠnghiÃªn
+   mã: [171365] [b' nghi\xc3\xaan']
+
+' nghiên': 8 ký tự, 9 byte: 20 6E 67 68 69 65 CC 82 6E
+   bắt đầu         Ġ | n | g | h | i | e | Ì | Ĥ | n
+   hạng     51 tại 0 Ġn | g | h | i | e | Ì | Ĥ | n
+   hạng    371 tại 3 Ġn | g | h | ie | Ì | Ĥ | n
+   hạng    584 tại 1 Ġn | gh | ie | Ì | Ĥ | n
+   hạng 149719 tại 0 Ġngh | ie | Ì | Ĥ | n
+   mã: [150008, 627, 136, 224, 77] [b' ngh', b'ie', b'\xcc', b'\x82', b'n']
+
+' được': 5 ký tự, 9 byte: 20 C4 91 C6 B0 E1 BB A3 63
+   bắt đầu         Ġ | Ä | ĳ | Æ | ° | á | » | £ | c
+   hạng   4556 tại 5 Ġ | Ä | ĳ | Æ | ° | á» | £ | c
+   hạng   9295 tại 0 ĠÄ | ĳ | Æ | ° | á» | £ | c
+   hạng  14168 tại 0 ĠÄĳ | Æ | ° | á» | £ | c
+   hạng  18107 tại 1 ĠÄĳ | Æ° | á» | £ | c
+   hạng  81133 tại 2 ĠÄĳ | Æ° | á»£ | c
+   hạng 148261 tại 1 ĠÄĳ | Æ°á»£ | c
+   hạng 149332 tại 1 ĠÄĳ | Æ°á»£c
+   hạng 169521 tại 0 ĠÄĳÆ°á»£c
+   mã: [169833] [b' \xc4\x91\xc6\xb0\xe1\xbb\xa3c']
+
+' được': 8 ký tự, 12 byte: 20 C4 91 75 CC 9B 6F CC 9B CC A3 63
+   bắt đầu         Ġ | Ä | ĳ | u | Ì | Ľ | o | Ì | Ľ | Ì | £ | c
+   hạng   9295 tại 0 ĠÄ | ĳ | u | Ì | Ľ | o | Ì | Ľ | Ì | £ | c
+   hạng  14168 tại 0 ĠÄĳ | u | Ì | Ľ | o | Ì | Ľ | Ì | £ | c
+   hạng 153630 tại 0 ĠÄĳu | Ì | Ľ | o | Ì | Ľ | Ì | £ | c
+   mã: [153921, 136, 249, 78, 136, 249, 136, 96, 66] [b' \xc4\x91u', b'\xcc', b'\x9b', b'o', b'\xcc', b'\x9b', b'\xcc', b'\xa3', b'c']
+
+' người': 6 ký tự, 9 byte: 20 6E 67 C6 B0 E1 BB 9D 69
+   bắt đầu         Ġ | n | g | Æ | ° | á | » | Ŀ | i
+   hạng     51 tại 0 Ġn | g | Æ | ° | á | » | Ŀ | i
+   hạng   4556 tại 4 Ġn | g | Æ | ° | á» | Ŀ | i
+   hạng   7275 tại 0 Ġng | Æ | ° | á» | Ŀ | i
+   hạng  18107 tại 1 Ġng | Æ° | á» | Ŀ | i
+   hạng  73428 tại 2 Ġng | Æ° | á»Ŀ | i
+   hạng 148289 tại 1 Ġng | Æ°á»Ŀ | i
+   hạng 150240 tại 1 Ġng | Æ°á»Ŀi
+   hạng 169527 tại 0 ĠngÆ°á»Ŀi
+   mã: [169839] [b' ng\xc6\xb0\xe1\xbb\x9di']
+
+' người': 9 ký tự, 12 byte: 20 6E 67 75 CC 9B 6F CC 9B CC 80 69
+   bắt đầu         Ġ | n | g | u | Ì | Ľ | o | Ì | Ľ | Ì | Ģ | i
+   hạng     51 tại 0 Ġn | g | u | Ì | Ľ | o | Ì | Ľ | Ì | Ģ | i
+   hạng   7275 tại 0 Ġng | u | Ì | Ľ | o | Ì | Ľ | Ì | Ģ | i
+   hạng  92957 tại 7 Ġng | u | Ì | Ľ | o | Ì | Ľ | ÌĢ | i
+   hạng 154832 tại 0 Ġngu | Ì | Ľ | o | Ì | Ľ | ÌĢ | i
+   mã: [155123, 136, 249, 78, 136, 249, 93213, 72] [b' ngu', b'\xcc', b'\x9b', b'o', b'\xcc', b'\x9b', b'\xcc\x80', b'i']
+
+' Việt': 5 ký tự, 7 byte: 20 56 69 E1 BB 87 74
+   bắt đầu         Ġ | V | i | á | » | ĩ | t
+   hạng    373 tại 0 ĠV | i | á | » | ĩ | t
+   hạng   4556 tại 2 ĠV | i | á» | ĩ | t
+   hạng  10817 tại 0 ĠVi | á» | ĩ | t
+   hạng  24175 tại 1 ĠVi | á»ĩ | t
+   hạng 148488 tại 1 ĠVi | á»ĩt
+   hạng 169620 tại 0 ĠViá»ĩt
+   mã: [169932] [b' Vi\xe1\xbb\x87t']
+
+' Việt': 7 ký tự, 9 byte: 20 56 69 65 CC A3 CC 82 74
+   bắt đầu         Ġ | V | i | e | Ì | £ | Ì | Ĥ | t
+   hạng    371 tại 2 Ġ | V | ie | Ì | £ | Ì | Ĥ | t
+   hạng    373 tại 0 ĠV | ie | Ì | £ | Ì | Ĥ | t
+   hạng  57042 tại 0 ĠVie | Ì | £ | Ì | Ĥ | t
+   mã: [57298, 136, 96, 136, 224, 83] [b' Vie', b'\xcc', b'\xa3', b'\xcc', b'\x82', b't']
+
+' khuếch': 7 ký tự, 9 byte: 20 6B 68 75 E1 BA BF 63 68
+   bắt đầu         Ġ | k | h | u | á | º | ¿ | c | h
+   hạng     73 tại 7 Ġ | k | h | u | á | º | ¿ | ch
+   hạng    324 tại 0 Ġk | h | u | á | º | ¿ | ch
+   hạng   6059 tại 3 Ġk | h | u | áº | ¿ | ch
+   hạng  15992 tại 1 Ġk | hu | áº | ¿ | ch
+   hạng  24979 tại 2 Ġk | hu | áº¿ | ch
+   hạng 151862 tại 0 Ġkhu | áº¿ | ch
+   hạng 202615 tại 1 Ġkhu | áº¿ch
+   mã: [152151, 202985] [b' khu', b'\xe1\xba\xbfch']
+
+' khuếch': 9 ký tự, 11 byte: 20 6B 68 75 65 CC 82 CC 81 63 68
+   bắt đầu         Ġ | k | h | u | e | Ì | Ĥ | Ì | ģ | c | h
+   hạng     73 tại 9 Ġ | k | h | u | e | Ì | Ĥ | Ì | ģ | ch
+   hạng    100 tại 3 Ġ | k | h | ue | Ì | Ĥ | Ì | ģ | ch
+   hạng    324 tại 0 Ġk | h | ue | Ì | Ĥ | Ì | ģ | ch
+   hạng  22186 tại 0 Ġkh | ue | Ì | Ĥ | Ì | ģ | ch
+   hạng  51777 tại 4 Ġkh | ue | Ì | Ĥ | Ìģ | ch
+   mã: [22442, 356, 136, 224, 52033, 329] [b' kh', b'ue', b'\xcc', b'\x82', b'\xcc\x81', b'ch']
+
+' trương': 7 ký tự, 9 byte: 20 74 72 C6 B0 C6 A1 6E 67
+   bắt đầu         Ġ | t | r | Æ | ° | Æ | ¡ | n | g
+   hạng      3 tại 0 Ġt | r | Æ | ° | Æ | ¡ | n | g
+   hạng    223 tại 0 Ġtr | Æ | ° | Æ | ¡ | n | g
+   hạng    682 tại 5 Ġtr | Æ | ° | Æ | ¡ | ng
+   hạng  18107 tại 1 Ġtr | Æ° | Æ | ¡ | ng
+   hạng  37177 tại 2 Ġtr | Æ° | Æ¡ | ng
+   hạng  77427 tại 1 Ġtr | Æ°Æ¡ | ng
+   hạng  82168 tại 1 Ġtr | Æ°Æ¡ng
+   hạng 175977 tại 0 ĠtrÆ°Æ¡ng
+   mã: [176298] [b' tr\xc6\xb0\xc6\xa1ng']
+
+' trương': 9 ký tự, 11 byte: 20 74 72 75 CC 9B 6F CC 9B 6E 67
+   bắt đầu         Ġ | t | r | u | Ì | Ľ | o | Ì | Ľ | n | g
+   hạng      3 tại 0 Ġt | r | u | Ì | Ľ | o | Ì | Ľ | n | g
+   hạng    223 tại 0 Ġtr | u | Ì | Ľ | o | Ì | Ľ | n | g
+   hạng    682 tại 7 Ġtr | u | Ì | Ľ | o | Ì | Ľ | ng
+   hạng 191941 tại 0 Ġtru | Ì | Ľ | o | Ì | Ľ | ng
+   mã: [192294, 136, 249, 78, 136, 249, 938] [b' tru', b'\xcc', b'\x9b', b'o', b'\xcc', b'\x9b', b'ng']
+
+' ươm': 4 ký tự, 6 byte: 20 C6 B0 C6 A1 6D
+   bắt đầu         Ġ | Æ | ° | Æ | ¡ | m
+   hạng  18107 tại 1 Ġ | Æ° | Æ | ¡ | m
+   hạng  37177 tại 2 Ġ | Æ° | Æ¡ | m
+   hạng  77427 tại 1 Ġ | Æ°Æ¡ | m
+   hạng 231536 tại 1 Ġ | Æ°Æ¡m
+   mã: [220, 231970] [b' ', b'\xc6\xb0\xc6\xa1m']
+
+' ươm': 6 ký tự, 8 byte: 20 75 CC 9B 6F CC 9B 6D
+   bắt đầu         Ġ | u | Ì | Ľ | o | Ì | Ľ | m
+   hạng    304 tại 0 Ġu | Ì | Ľ | o | Ì | Ľ | m
+   mã: [560, 136, 249, 78, 136, 249, 76] [b' u', b'\xcc', b'\x9b', b'o', b'\xcc', b'\x9b', b'm']
+
+' lượng': 6 ký tự, 9 byte: 20 6C C6 B0 E1 BB A3 6E 67
+   bắt đầu         Ġ | l | Æ | ° | á | » | £ | n | g
+   hạng     68 tại 0 Ġl | Æ | ° | á | » | £ | n | g
+   hạng    682 tại 6 Ġl | Æ | ° | á | » | £ | ng
+   hạng   4556 tại 3 Ġl | Æ | ° | á» | £ | ng
+   hạng  18107 tại 1 Ġl | Æ° | á» | £ | ng
+   hạng  81133 tại 2 Ġl | Æ° | á»£ | ng
+   hạng 148261 tại 1 Ġl | Æ°á»£ | ng
+   hạng 149498 tại 1 Ġl | Æ°á»£ng
+   hạng 169633 tại 0 ĠlÆ°á»£ng
+   mã: [169945] [b' l\xc6\xb0\xe1\xbb\xa3ng']
+
+' lượng': 9 ký tự, 12 byte: 20 6C 75 CC 9B 6F CC 9B CC A3 6E 67
+   bắt đầu         Ġ | l | u | Ì | Ľ | o | Ì | Ľ | Ì | £ | n | g
+   hạng     68 tại 0 Ġl | u | Ì | Ľ | o | Ì | Ľ | Ì | £ | n | g
+   hạng    682 tại 9 Ġl | u | Ì | Ľ | o | Ì | Ľ | Ì | £ | ng
+   hạng  23706 tại 0 Ġlu | Ì | Ľ | o | Ì | Ľ | Ì | £ | ng
+   mã: [23962, 136, 249, 78, 136, 249, 136, 96, 938] [b' lu', b'\xcc', b'\x9b', b'o', b'\xcc', b'\x9b', b'\xcc', b'\xa3', b'ng']

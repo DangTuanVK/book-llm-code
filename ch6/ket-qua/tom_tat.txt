@@ -1,0 +1,14 @@
+lambda TB trên 320 hệ số: 0.456; < 0,05: 139; 0,05-0,5: 86; 0,5-1,5: 54; >= 1,5: 41
+số nhánh có lambda TB >= 0,1 ở mỗi lần chèn: {0: 4, 1: 28, 2: 20, 3: 19, 4: 9}
+nhánh 0: lambda TB >= 0,5 ở 20 lần chèn, < 0,05 ở 32; rms 0.0084 -> 1.2695
+nhánh 1: lambda TB >= 0,5 ở 39 lần chèn, < 0,05 ở 18; rms 0.0084 -> 3.7930
+nhánh 2: lambda TB >= 0,5 ở 27 lần chèn, < 0,05 ở 30; rms 0.0084 -> 2.5111
+nhánh 3: lambda TB >= 0,5 ở 9 lần chèn, < 0,05 ở 59; rms 0.0084 -> 1.1103
+sd của lambda theo token, trung vị: 0.0643 ; lớn nhất: 0.7689 ; sd >= 0,2: 74
+cổng TB: 0.462 ; sd theo token 0.165 ; sd theo chiều 0.307
+nhánh đóng góp nhiều nhất cho x: {0: 19, 1: 32, 2: 22, 3: 8} ; phần lớn nhất TB 0.534
+cos TB giữa các nhánh, k 0..0: 1.0
+cos TB giữa các nhánh, k 1..39: 0.152
+cos TB giữa các nhánh, k 40..79: 0.203
+nhánh 3, k 31..63: rms 0.2329 -> 0.2353, tổng lambda TB 0.7261, phần trong x TB 0.140
+nhánh 0, k 13..37: rms 0.0651 -> 0.0736, tổng lambda TB 1.5953, phần trong x TB 0.127

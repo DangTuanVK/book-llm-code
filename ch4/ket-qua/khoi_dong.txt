@@ -1,0 +1,28 @@
+== lần 1, chưa có trong page cache
+  Startup: 2.20 s (GGUF 0.22 s + load 1.98 s) | VmRSS: 929.6 MiB | Threads: 24
+[GENERATION] (+0 cached sys) | Generating up to 100 tokens...
+[14.34 tok/s | BEST 25.31 | 100 tok | prefill 42178 ms (1.0 tok/s) | dense 16.3 + hc 5.1 + ple 0.7 + moe 45.3 + io 0.0 + lm 2.0 ms | k_eff 8.00/8 | hot-hit 100.0% | ctx 140/2048 | VmRSS 13416 MiB]
+== lần 1, đã có trong page cache
+  Startup: 0.61 s (GGUF 0.22 s + load 0.39 s) | VmRSS: 920.5 MiB | Threads: 24
+[GENERATION] (+0 cached sys) | Generating up to 100 tokens...
+[23.84 tok/s | BEST 25.36 | 100 tok | prefill 1941 ms (21.1 tok/s) | dense 16.3 + hc 5.1 + ple 0.6 + moe 17.8 + io 0.0 + lm 2.2 ms | k_eff 8.00/8 | hot-hit 100.0% | ctx 140/2048 | VmRSS 13430 MiB]
+== lần 2, chưa có trong page cache
+  Startup: 2.20 s (GGUF 0.23 s + load 1.97 s) | VmRSS: 931.4 MiB | Threads: 24
+[GENERATION] (+0 cached sys) | Generating up to 100 tokens...
+[14.46 tok/s | BEST 25.62 | 100 tok | prefill 42103 ms (1.0 tok/s) | dense 16.2 + hc 5.1 + ple 0.9 + moe 44.4 + io 0.0 + lm 2.1 ms | k_eff 8.00/8 | hot-hit 100.0% | ctx 140/2048 | VmRSS 13415 MiB]
+== lần 2, đã có trong page cache
+  Startup: 0.61 s (GGUF 0.22 s + load 0.39 s) | VmRSS: 920.6 MiB | Threads: 24
+[GENERATION] (+0 cached sys) | Generating up to 100 tokens...
+[23.87 tok/s | BEST 25.41 | 100 tok | prefill 1945 ms (21.1 tok/s) | dense 16.2 + hc 5.0 + ple 0.6 + moe 18.0 + io 0.0 + lm 2.0 ms | k_eff 8.00/8 | hot-hit 100.0% | ctx 140/2048 | VmRSS 13424 MiB]
+== lần 3, chưa có trong page cache
+  Startup: 2.19 s (GGUF 0.22 s + load 1.97 s) | VmRSS: 938.6 MiB | Threads: 24
+[GENERATION] (+0 cached sys) | Generating up to 100 tokens...
+[14.15 tok/s | BEST 25.32 | 100 tok | prefill 41945 ms (1.0 tok/s) | dense 16.2 + hc 5.1 + ple 0.8 + moe 46.0 + io 0.0 + lm 2.1 ms | k_eff 8.00/8 | hot-hit 100.0% | ctx 140/2048 | VmRSS 13416 MiB]
+== lần 3, đã có trong page cache
+  Startup: 0.61 s (GGUF 0.22 s + load 0.39 s) | VmRSS: 920.4 MiB | Threads: 24
+[GENERATION] (+0 cached sys) | Generating up to 100 tokens...
+[23.95 tok/s | BEST 25.74 | 100 tok | prefill 1947 ms (21.1 tok/s) | dense 16.2 + hc 5.1 + ple 0.6 + moe 17.8 + io 0.0 + lm 2.0 ms | k_eff 8.00/8 | hot-hit 100.0% | ctx 140/2048 | VmRSS 13420 MiB]
+
+real	3m15.977s
+user	21m6.438s
+sys	28m20.469s

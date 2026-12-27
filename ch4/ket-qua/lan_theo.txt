@@ -1,0 +1,9 @@
+ghep tai 5, hang 4556, truoc khi ghep co 9 ky hieu, token moi 4812
+ghep tai 0, hang 9295, truoc khi ghep co 8 ky hieu, token moi 9551
+ghep tai 0, hang 14168, truoc khi ghep co 7 ky hieu, token moi 14424
+ghep tai 1, hang 18107, truoc khi ghep co 6 ky hieu, token moi 18363
+ghep tai 2, hang 81133, truoc khi ghep co 5 ky hieu, token moi 81389
+ghep tai 1, hang 148261, truoc khi ghep co 4 ky hieu, token moi 148550
+ghep tai 1, hang 149332, truoc khi ghep co 3 ky hieu, token moi 149621
+ghep tai 0, hang 169521, truoc khi ghep co 2 ky hieu, token moi 169833
+169833 

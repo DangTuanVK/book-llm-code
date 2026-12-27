@@ -1,0 +1,14 @@
+module:- -> gpt (khai báo dòng 108): token_id=2, pos_id=2
+gpt:112 -> rmsnorm (khai báo dòng 103): x dài 4
+gpt:117 -> rmsnorm (khai báo dòng 103): x dài 4
+gpt:118 -> linear (khai báo dòng 94): W 4x4, x dài 4
+gpt:119 -> linear (khai báo dòng 94): W 4x4, x dài 4
+gpt:120 -> linear (khai báo dòng 94): W 4x4, x dài 4
+gpt:130 -> softmax (khai báo dòng 97): 3 điểm
+gpt:130 -> softmax (khai báo dòng 97): 3 điểm
+gpt:133 -> linear (khai báo dòng 94): W 4x4, x dài 4
+gpt:137 -> rmsnorm (khai báo dòng 103): x dài 4
+gpt:138 -> linear (khai báo dòng 94): W 16x4, x dài 4
+gpt:140 -> linear (khai báo dòng 94): W 4x16, x dài 16
+gpt:143 -> linear (khai báo dòng 94): W 3x4, x dài 4
+KV cache của tầng 0: 3 key, 3 value

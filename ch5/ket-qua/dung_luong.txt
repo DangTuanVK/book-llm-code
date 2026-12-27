@@ -1,0 +1,21 @@
+cả tệp: 35.896 tỉ tham số, 23.653 GB, 5.271 bit mỗi tham số
+  Q5_K       14250.2 triệu ( 39.7%)     9797.0 MB ( 41.4%)
+  Q4_K       12884.9 triệu ( 35.9%)     7247.8 MB ( 30.6%)
+  Q8_0        2259.9 triệu (  6.3%)     2401.2 MB ( 10.2%)
+  IQ4_XS      4295.0 triệu ( 12.0%)     2281.7 MB (  9.6%)
+  Q6_K        2147.5 triệu (  6.0%)     1761.6 MB (  7.4%)
+  F32           23.3 triệu (  0.1%)       93.2 MB (  0.4%)
+  BF16          35.4 triệu (  0.1%)       70.8 MB (  0.3%)
+  F16            0.0 triệu (  0.0%)        0.1 MB (  0.0%)
+chuyên gia, tầng 0-39: 32.212 tỉ tham số, 20.149 GB, 5.004 bit mỗi tham số
+  Q5_K       12884.9 triệu ( 40.0%)     8858.4 MB ( 44.0%)
+  Q4_K       12884.9 triệu ( 40.0%)     7247.8 MB ( 36.0%)
+  IQ4_XS      4295.0 triệu ( 13.3%)     2281.7 MB ( 11.3%)
+  Q6_K        2147.5 triệu (  6.7%)     1761.6 MB (  8.7%)
+  mỗi token đọc 8/256: 630 MB
+    nếu tất cả là BF16: 2013 MB
+    nếu tất cả là Q8_0: 1070 MB
+    nếu tất cả là Q6_K: 826 MB
+    nếu tất cả là Q5_K: 692 MB
+    nếu tất cả là Q4_K: 566 MB
+    nếu tất cả là IQ4_XS: 535 MB

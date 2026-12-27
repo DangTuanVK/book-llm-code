@@ -1,0 +1,7 @@
+T = 1 tổng 3636 {'layer0.attn_wq': 256, 'layer0.attn_wk': 256, 'layer0.attn_wv': 256, 'layer0.attn_wo': 256, 'layer0.mlp_fc1': 1024, 'layer0.mlp_fc2': 1024, 'lm_head': 432} phần khác 132
+T = 16 tổng 4176 {'layer0.attn_wq': 256, 'layer0.attn_wk': 256, 'layer0.attn_wv': 256, 'layer0.attn_wo': 256, 'layer0.mlp_fc1': 1024, 'layer0.mlp_fc2': 1024, 'lm_head': 432} phần khác 672
+token  1: có cache 3.52 ms, tính lại 3.12 ms
+token  4: có cache 3.76 ms, tính lại 22.86 ms
+token  8: có cache 3.94 ms, tính lại 44.09 ms
+token 16: có cache 4.38 ms, tính lại 97.24 ms
+cả chuỗi 16 token: có 87.0 ms, tính lại 787.8 ms, gấp 9.1

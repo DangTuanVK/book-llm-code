@@ -1,0 +1,12 @@
+softmax(2; 1; 0) = [0.6652, 0.2447, 0.09]
+softmax(102; 101; 100) = [0.6652, 0.2447, 0.09]
+softmax(0.5 * (2; 1; 0)) = [0.5065, 0.3072, 0.1863]
+softmax(2 * (2; 1; 0)) = [0.8668, 0.1173, 0.0159]
+softmax(4 * (2; 1; 0)) = [0.9817, 0.018, 0.0003]
+math.exp(1000): math range error
+softmax(1000; 999; 998) = [0.6652, 0.2447, 0.09]
+16 khóa ngẫu nhiên, 2.000 lần thử, trung bình của trọng số lớn nhất:
+d_h =   4: phương sai tích    3.9; có chia 0.232; không chia 0.420
+d_h =  16: phương sai tích   15.9; có chia 0.245; không chia 0.686
+d_h =  64: phương sai tích   64.8; có chia 0.248; không chia 0.848
+d_h = 256: phương sai tích  253.1; có chia 0.244; không chia 0.928

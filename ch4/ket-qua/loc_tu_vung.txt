@@ -1,0 +1,9 @@
+bộ lọc gốc   : giữ  140451 / 248320 token, ma trận 1 bit 36.4 MiB
+bộ lọc đã vá : giữ  142843 / 248320 token, ma trận 1 bit 37.1 MiB
+thêm nhờ bản vá: 2392 ['\\xe1\\xbb', 'ề', 'ứ', 'ỗ', ' sản', 'ục', 'ường', 'ắt', 'Ệ', 'ắm', 'ười', 'ọng', 'ẹp']
+Anh   gốc   : token bị loại      0 / 48048 =   0.0%, từ có token bị loại   0.0% []
+Anh   đã vá : token bị loại      0 / 48048 =   0.0%, từ có token bị loại   0.0% []
+Việt  gốc   : token bị loại  27897 / 62453 =  44.7%, từ có token bị loại  52.0% ['của', 'một', 'được', 'những', 'người', 'thể', 'ở', 'với']
+Việt  đã vá : token bị loại      0 / 62453 =   0.0%, từ có token bị loại   0.0% []
+chữ thường bị loại: 47 ảạằắẳẵặầấẩẫậẻẽẹềếểễệỉịỏọồốổỗộơờớởỡợủụưừứửữựỳỷỹỵ
+chữ thường được giữ: 42 aàáãăâbcdđeèéêghiìíĩklmnoòóõôpqrstuùúũvxyý

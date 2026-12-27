@@ -1,0 +1,24 @@
+80 hc_norm [8192] 16384
+80 input_mix_weight_down [256, 8192] 4194304
+80 input_mix_weight_up [8192, 256] 4194304
+80 block_inject_weight không có trong kho
+0 hc_norm [8192] 16384
+0 input_mix_weight_down [256, 8192] 4194304
+0 input_mix_weight_up [8192, 256] 4194304
+0 block_inject_weight [4, 8192] 65536
+1 hc_norm [8192] 16384
+1 input_mix_weight_down [256, 8192] 4194304
+1 input_mix_weight_up [8192, 256] 4194304
+1 block_inject_weight [4, 8192] 65536
+39 hc_norm [8192] 16384
+39 input_mix_weight_down [256, 8192] 4194304
+39 input_mix_weight_up [8192, 256] 4194304
+39 block_inject_weight [4, 8192] 65536
+40 hc_norm [8192] 16384
+40 input_mix_weight_down [256, 8192] 4194304
+40 input_mix_weight_up [8192, 256] 4194304
+40 block_inject_weight [4, 8192] 65536
+79 hc_norm [8192] 16384
+79 input_mix_weight_down [256, 8192] 4194304
+79 input_mix_weight_up [8192, 256] 4194304
+79 block_inject_weight [4, 8192] 65536

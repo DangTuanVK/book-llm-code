@@ -1,0 +1,5 @@
+p = 1.0: giữ trung bình 27.0 token (ít nhất 27, nhiều nhất 27); khác nhau 2928/3000; có trong dữ liệu 246/3000; ví dụ aadara, nartis, sinkt, amdan, alain
+p = 0.95: giữ trung bình 14.7 token (ít nhất 2, nhiều nhất 22); khác nhau 2922/3000; có trong dữ liệu 307/3000; ví dụ azona, chanyna, sirny, amnela, kailen
+p = 0.9: giữ trung bình 11.5 token (ít nhất 1, nhiều nhất 19); khác nhau 2905/3000; có trong dữ liệu 401/3000; ví dụ ahyla, esania, aryatt, ardan, anni
+p = 0.8: giữ trung bình 8.2 token (ít nhất 1, nhiều nhất 15); khác nhau 2818/3000; có trong dữ liệu 579/3000; ví dụ asona, liane, calyare, arran, anne
+p = 0.5: giữ trung bình 3.6 token (ít nhất 1, nhiều nhất 6); khác nhau 953/3000; có trong dữ liệu 1486/3000; ví dụ arelen, sarele, kere, ane, kana

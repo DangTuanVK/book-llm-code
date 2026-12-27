@@ -1,0 +1,10 @@
+L0.gate_up model.language_model.layers.0.mlp.experts.gate_up_proj [256, 1024, 2048] [16, 1024, 2048] 67108864
+L0.down model.language_model.layers.0.mlp.experts.down_proj [256, 2048, 512] [16, 2048, 512] 33554432
+L16.gate_up model.language_model.layers.16.mlp.experts.gate_up_proj [256, 1024, 2048] [16, 1024, 2048] 67108864
+L16.down model.language_model.layers.16.mlp.experts.down_proj [256, 2048, 512] [16, 2048, 512] 33554432
+L36.gate_up model.language_model.layers.36.mlp.experts.gate_up_proj [256, 1024, 2048] [16, 1024, 2048] 67108864
+L36.down model.language_model.layers.36.mlp.experts.down_proj [256, 2048, 512] [16, 2048, 512] 33554432
+L3.q model.language_model.layers.3.self_attn.q_proj.weight [8192, 2048] [8192, 2048] 33554432
+L3.o model.language_model.layers.3.self_attn.o_proj.weight [2048, 4096] [2048, 4096] 16777216
+L0.out model.language_model.layers.0.linear_attn.out_proj.weight [2048, 4096] [2048, 4096] 16777216
+lm_head lm_head.weight [248320, 2048] [16384, 2048] 67108864

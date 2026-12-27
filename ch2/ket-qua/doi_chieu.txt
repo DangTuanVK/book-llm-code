@@ -1,0 +1,6 @@
+1413 token: sai số lớn nhất của logit 3.55e-15, số lần token đứng đầu khác nhau 0
+goc        trung vị 76.21 ms cho 16 token (10%-90%: 74.14-80.80), 210 token/s, gấp 1.0 lần bản gốc
+so_thuong  trung vị 4.39 ms cho 16 token (10%-90%: 4.37-4.50), 3648 token/s, gấp 17.4 lần bản gốc
+bo_logit   trung vị 3.95 ms cho 16 token (10%-90%: 3.91-4.04), 4046 token/s, gấp 19.3 lần bản gốc
+token 1: tạo 7573 đối tượng Value
+token 16: tạo 9073 đối tượng Value
