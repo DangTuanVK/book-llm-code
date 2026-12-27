@@ -1,0 +1,2 @@
+tầng 0, 64 token: SNR của o 47.98 dB; nếu không đổi thứ tự đầu V: -2.53 dB
+tầng 16, 64 token: SNR của o 40.86 dB; nếu không đổi thứ tự đầu V: -2.91 dB

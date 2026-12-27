@@ -1,0 +1,23 @@
+# Lần đo thứ nhất
+24 luồng goc   ms mỗi token: nhân ma trận 13.744, tích chập và chuẩn hóa 1.462, hồi quy 0.990, cả khối trộn token (gồm QSA) 16.471
+24 luồng kiem  ms mỗi token: nhân ma trận 13.631, tích chập và chuẩn hóa 1.451, hồi quy 0.987, cả khối trộn token (gồm QSA) 16.330
+24 luồng fp32  ms mỗi token: nhân ma trận 13.757, tích chập và chuẩn hóa 1.451, hồi quy 1.222, cả khối trộn token (gồm QSA) 16.698
+ 8 luồng goc   ms mỗi token: nhân ma trận 21.998, tích chập và chuẩn hóa 1.301, hồi quy 1.164, cả khối trộn token (gồm QSA) 24.735
+ 8 luồng kiem  ms mỗi token: nhân ma trận 22.008, tích chập và chuẩn hóa 1.278, hồi quy 1.172, cả khối trộn token (gồm QSA) 24.727
+ 8 luồng fp32  ms mỗi token: nhân ma trận 22.199, tích chập và chuẩn hóa 1.269, hồi quy 1.450, cả khối trộn token (gồm QSA) 25.190
+ 1 luồng goc   ms mỗi token: nhân ma trận 126.181, tích chập và chuẩn hóa 1.266, hồi quy 5.701, cả khối trộn token (gồm QSA) 133.522
+ 1 luồng kiem  ms mỗi token: nhân ma trận 168.058, tích chập và chuẩn hóa 1.472, hồi quy 6.262, cả khối trộn token (gồm QSA) 176.743
+ 1 luồng fp32  ms mỗi token: nhân ma trận 198.719, tích chập và chuẩn hóa 1.817, hồi quy 7.276, cả khối trộn token (gồm QSA) 208.192
+# Đo lại hai lượt ở 24 và 1 luồng (bắt đầu từ nhân khác). Số đo 1 luồng dao động, chỉ dùng dưới dạng khoảng.
+24 luồng goc   ms mỗi token: nhân ma trận 19.243, tích chập và chuẩn hóa 1.998, hồi quy 2.776, cả khối trộn token (gồm QSA) 24.340
+24 luồng kiem  ms mỗi token: nhân ma trận 13.720, tích chập và chuẩn hóa 1.453, hồi quy 0.988, cả khối trộn token (gồm QSA) 16.421
+24 luồng fp32  ms mỗi token: nhân ma trận 14.507, tích chập và chuẩn hóa 1.449, hồi quy 1.242, cả khối trộn token (gồm QSA) 17.469
+ 1 luồng goc   ms mỗi token: nhân ma trận 173.084, tích chập và chuẩn hóa 2.025, hồi quy 8.641, cả khối trộn token (gồm QSA) 184.079
+ 1 luồng kiem  ms mỗi token: nhân ma trận 165.595, tích chập và chuẩn hóa 1.237, hồi quy 7.311, cả khối trộn token (gồm QSA) 174.467
+ 1 luồng fp32  ms mỗi token: nhân ma trận 150.870, tích chập và chuẩn hóa 1.921, hồi quy 6.329, cả khối trộn token (gồm QSA) 159.813
+24 luồng goc   ms mỗi token: nhân ma trận 14.111, tích chập và chuẩn hóa 1.469, hồi quy 1.007, cả khối trộn token (gồm QSA) 16.862
+24 luồng kiem  ms mỗi token: nhân ma trận 14.255, tích chập và chuẩn hóa 1.447, hồi quy 1.005, cả khối trộn token (gồm QSA) 16.972
+24 luồng fp32  ms mỗi token: nhân ma trận 15.251, tích chập và chuẩn hóa 1.543, hồi quy 1.894, cả khối trộn token (gồm QSA) 18.952
+ 1 luồng goc   ms mỗi token: nhân ma trận 164.472, tích chập và chuẩn hóa 2.011, hồi quy 7.535, cả khối trộn token (gồm QSA) 174.345
+ 1 luồng kiem  ms mỗi token: nhân ma trận 150.883, tích chập và chuẩn hóa 1.615, hồi quy 6.121, cả khối trộn token (gồm QSA) 158.943
+ 1 luồng fp32  ms mỗi token: nhân ma trận 123.856, tích chập và chuẩn hóa 1.236, hồi quy 5.514, cả khối trộn token (gồm QSA) 130.926

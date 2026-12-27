@@ -1,0 +1,7 @@
+dưới 1           141 đầu, beta trung bình 0.894, số tầng có ít nhất một đầu 28
+1 đến 8          298 đầu, beta trung bình 0.677, số tầng có ít nhất một đầu 30
+8 đến 64         245 đầu, beta trung bình 0.444, số tầng có ít nhất một đầu 29
+64 đến 512       119 đầu, beta trung bình 0.325, số tầng có ít nhất một đầu 29
+512 đến 4.096    118 đầu, beta trung bình 0.298, số tầng có ít nhất một đầu 30
+trên 4.096        39 đầu, beta trung bình 0.217, số tầng có ít nhất một đầu 16
+beta trung bình mọi đầu 0.541; rho (trung bình nhân) nhỏ nhất 0
