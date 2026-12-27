@@ -1,0 +1,66 @@
+ 1 luồng | vùng rỗng 0.15 us | rào 0.11 us
+ 1 luồng |    32 hàng |     69.6 KB |     6.79 us |   10.3 GB/s
+ 1 luồng |    64 hàng |    139.3 KB |    12.59 us |   11.1 GB/s
+ 1 luồng |   128 hàng |    278.5 KB |    23.78 us |   11.7 GB/s
+ 1 luồng |   256 hàng |    557.1 KB |    45.95 us |   12.1 GB/s
+ 1 luồng |   512 hàng |   1114.1 KB |    90.74 us |   12.3 GB/s
+ 1 luồng |  1024 hàng |   2228.2 KB |   180.26 us |   12.4 GB/s
+ 1 luồng |  2048 hàng |   4456.4 KB |   358.37 us |   12.4 GB/s
+ 1 luồng |  4096 hàng |   8912.9 KB |   713.57 us |   12.5 GB/s
+ 1 luồng |  8192 hàng |  17825.8 KB |  1425.75 us |   12.5 GB/s
+ 1 luồng | 16384 hàng |  35651.6 KB |  2847.79 us |   12.5 GB/s
+ 2 luồng | vùng rỗng 0.56 us | rào 0.17 us
+ 2 luồng |    32 hàng |     69.6 KB |     4.87 us |   14.3 GB/s
+ 2 luồng |    64 hàng |    139.3 KB |     8.41 us |   16.6 GB/s
+ 2 luồng |   128 hàng |    278.5 KB |    15.25 us |   18.3 GB/s
+ 2 luồng |   256 hàng |    557.1 KB |    28.78 us |   19.4 GB/s
+ 2 luồng |   512 hàng |   1114.1 KB |    53.01 us |   21.0 GB/s
+ 2 luồng |  1024 hàng |   2228.2 KB |    97.75 us |   22.8 GB/s
+ 2 luồng |  2048 hàng |   4456.4 KB |   185.70 us |   24.0 GB/s
+ 2 luồng |  4096 hàng |   8912.9 KB |   370.10 us |   24.1 GB/s
+ 2 luồng |  8192 hàng |  17825.8 KB |   735.81 us |   24.2 GB/s
+ 2 luồng | 16384 hàng |  35651.6 KB |  1467.73 us |   24.3 GB/s
+ 4 luồng | vùng rỗng 0.98 us | rào 0.34 us
+ 4 luồng |    32 hàng |     69.6 KB |     3.93 us |   17.7 GB/s
+ 4 luồng |    64 hàng |    139.3 KB |     6.03 us |   23.1 GB/s
+ 4 luồng |   128 hàng |    278.5 KB |    10.39 us |   26.8 GB/s
+ 4 luồng |   256 hàng |    557.1 KB |    18.17 us |   30.7 GB/s
+ 4 luồng |   512 hàng |   1114.1 KB |    34.48 us |   32.3 GB/s
+ 4 luồng |  1024 hàng |   2228.2 KB |    62.11 us |   35.9 GB/s
+ 4 luồng |  2048 hàng |   4456.4 KB |   110.98 us |   40.2 GB/s
+ 4 luồng |  4096 hàng |   8912.9 KB |   208.31 us |   42.8 GB/s
+ 4 luồng |  8192 hàng |  17825.8 KB |   419.49 us |   42.5 GB/s
+ 4 luồng | 16384 hàng |  35651.6 KB |   819.83 us |   43.5 GB/s
+ 8 luồng | vùng rỗng 1.64 us | rào 0.57 us
+ 8 luồng |    32 hàng |     69.6 KB |     3.93 us |   17.7 GB/s
+ 8 luồng |    64 hàng |    139.3 KB |     4.83 us |   28.8 GB/s
+ 8 luồng |   128 hàng |    278.5 KB |     7.79 us |   35.8 GB/s
+ 8 luồng |   256 hàng |    557.1 KB |    12.98 us |   42.9 GB/s
+ 8 luồng |   512 hàng |   1114.1 KB |    22.82 us |   48.8 GB/s
+ 8 luồng |  1024 hàng |   2228.2 KB |    40.95 us |   54.4 GB/s
+ 8 luồng |  2048 hàng |   4456.4 KB |    71.51 us |   62.3 GB/s
+ 8 luồng |  4096 hàng |   8912.9 KB |   132.53 us |   67.3 GB/s
+ 8 luồng |  8192 hàng |  17825.8 KB |   253.56 us |   70.3 GB/s
+ 8 luồng | 16384 hàng |  35651.6 KB |   500.69 us |   71.2 GB/s
+16 luồng | vùng rỗng 2.74 us | rào 0.97 us
+16 luồng |    32 hàng |     69.6 KB |     4.60 us |   15.2 GB/s
+16 luồng |    64 hàng |    139.3 KB |     5.18 us |   26.9 GB/s
+16 luồng |   128 hàng |    278.5 KB |     6.66 us |   41.9 GB/s
+16 luồng |   256 hàng |    557.1 KB |    10.12 us |   55.0 GB/s
+16 luồng |   512 hàng |   1114.1 KB |    17.26 us |   64.5 GB/s
+16 luồng |  1024 hàng |   2228.2 KB |    29.95 us |   74.4 GB/s
+16 luồng |  2048 hàng |   4456.4 KB |    50.28 us |   88.6 GB/s
+16 luồng |  4096 hàng |   8912.9 KB |    93.05 us |   95.8 GB/s
+16 luồng |  8192 hàng |  17825.8 KB |   175.60 us |  101.5 GB/s
+16 luồng | 16384 hàng |  35651.6 KB |   338.52 us |  105.3 GB/s
+24 luồng | vùng rỗng 3.94 us | rào 1.40 us
+24 luồng |    32 hàng |     69.6 KB |     5.71 us |   12.2 GB/s
+24 luồng |    64 hàng |    139.3 KB |     6.11 us |   22.8 GB/s
+24 luồng |   128 hàng |    278.5 KB |     7.23 us |   38.5 GB/s
+24 luồng |   256 hàng |    557.1 KB |     9.82 us |   56.7 GB/s
+24 luồng |   512 hàng |   1114.1 KB |    15.57 us |   71.5 GB/s
+24 luồng |  1024 hàng |   2228.2 KB |    26.26 us |   84.9 GB/s
+24 luồng |  2048 hàng |   4456.4 KB |    46.20 us |   96.5 GB/s
+24 luồng |  4096 hàng |   8912.9 KB |    84.18 us |  105.9 GB/s
+24 luồng |  8192 hàng |  17825.8 KB |   159.74 us |  111.6 GB/s
+24 luồng | 16384 hàng |  35651.6 KB |   309.96 us |  115.0 GB/s

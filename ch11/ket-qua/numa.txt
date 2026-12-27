@@ -1,0 +1,12 @@
+ 1 luồng | CPU 0 | dữ liệu 0 |   15.6 GB/s | trễ, trang 2 MB: 82 ns | trễ, trang 4 KB: 94 ns
+ 1 luồng | CPU 0 | dữ liệu 1 |   10.6 GB/s | trễ, trang 2 MB: 143 ns | trễ, trang 4 KB: 156 ns
+ 1 luồng | CPU 1 | dữ liệu 0 |   10.6 GB/s | trễ, trang 2 MB: 150 ns | trễ, trang 4 KB: 161 ns
+ 1 luồng | CPU 1 | dữ liệu 1 |   15.4 GB/s | trễ, trang 2 MB: 92 ns | trễ, trang 4 KB: 99 ns
+24 luồng | CPU 0 | dữ liệu 0 |  130.9 GB/s
+24 luồng | CPU 0 | dữ liệu 1 |   55.6 GB/s
+24 luồng | CPU 1 | dữ liệu 0 |   55.5 GB/s
+24 luồng | CPU 1 | dữ liệu 1 |  128.7 GB/s
+48 luồng | CPU 2 | dữ liệu 0 |   92.9 GB/s
+48 luồng | CPU 2 | dữ liệu 1 |   92.5 GB/s
+48 luồng | CPU 2 | dữ liệu 2 |  138.3 GB/s
+24 luồng | CPU 0 | dữ liệu 2 |  100.0 GB/s

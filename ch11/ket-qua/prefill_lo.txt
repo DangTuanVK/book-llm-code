@@ -1,0 +1,10 @@
+ub   1 | 503 token | 20702 ms | 24.3 token/s
+ub   2 | 503 token | 13643 ms | 36.9 token/s
+ub   4 | 503 token | 9532 ms | 52.8 token/s
+ub   8 | 503 token | 7874 ms | 63.9 token/s
+ub  16 | 503 token | 7141 ms | 70.4 token/s
+ub  32 | 503 token | 6006 ms | 83.8 token/s
+ub  64 | 503 token | 5440 ms | 92.5 token/s
+ub 128 | 503 token | 5054 ms | 99.5 token/s
+ub 256 | 503 token | 4705 ms | 106.9 token/s
+ub 512 | 503 token | 4465 ms | 112.7 token/s

@@ -1,0 +1,11 @@
+ 1 luồng: a = 1.44 us, B' = 12.5 GB/s
+ 2 luồng: a = 3.89 us, B' = 23.6 GB/s
+ 4 luồng: a = 3.50 us, B' = 38.8 GB/s
+ 8 luồng: a = 3.51 us, B' = 61.3 GB/s
+16 luồng: a = 3.74 us, B' = 89.1 GB/s
+24 luồng: a = 4.59 us, B' = 104.6 GB/s
+ 1 luồng | DeltaNet, QSA 109.2 / 133.6 | Gated Residual 29.0 / 34.0 | MoE gốc: đọc 88.1 + khởi động  1.6 + tuần tự 0.6 =  90.3 /  99.2 | MoE hai pha  88.8 /  98.8 ms (dự đoán / đo)
+ 4 luồng | DeltaNet, QSA  30.8 /  39.7 | Gated Residual  8.3 / 10.4 | MoE gốc: đọc 23.5 + khởi động  3.9 + tuần tự 0.6 =  28.1 /  33.3 | MoE hai pha  23.9 /  29.2 ms (dự đoán / đo)
+ 8 luồng | DeltaNet, QSA  18.1 /  24.7 | Gated Residual  4.9 /  7.1 | MoE gốc: đọc 12.8 + khởi động  3.9 + tuần tự 0.6 =  17.4 /  22.2 | MoE hai pha  13.2 /  17.4 ms (dự đoán / đo)
+16 luồng | DeltaNet, QSA  12.4 /  17.9 | Gated Residual  3.5 /  5.5 | MoE gốc: đọc  8.0 + khởi động  4.2 + tuần tự 0.6 =  12.8 /  18.0 | MoE hai pha   8.3 /  12.2 ms (dự đoán / đo)
+24 luồng | DeltaNet, QSA  11.4 /  16.6 | Gated Residual  3.2 /  5.2 | MoE gốc: đọc  6.7 + khởi động  5.1 + tuần tự 0.6 =  12.5 /  17.9 | MoE hai pha   7.2 /  11.1 ms (dự đoán / đo)

@@ -1,0 +1,7 @@
+lượt 1 | hai pha 0 | MoE 18.55 ms/token | Gated Residual 5.22 | 2806 lỗi trang nhẹ mỗi token
+# từ đây các trang đã được gắn
+lượt 2 | hai pha 1 | MoE 10.19 ms/token | Gated Residual 5.21 | 181 lỗi trang nhẹ mỗi token
+lượt 3 | hai pha 0 | MoE 15.53 ms/token | Gated Residual 5.10 | 119 lỗi trang nhẹ mỗi token
+lượt 4 | hai pha 1 | MoE 10.19 ms/token | Gated Residual 5.21 | 98 lỗi trang nhẹ mỗi token
+lượt 5 | hai pha 0 | MoE 15.53 ms/token | Gated Residual 5.10 | 94 lỗi trang nhẹ mỗi token
+lượt 6 | hai pha 1 | MoE 10.20 ms/token | Gated Residual 5.22 | 87 lỗi trang nhẹ mỗi token

@@ -1,0 +1,29 @@
+io_uring trên máy này: không có
+   4 KB | sâu   1 | nhóm luồng |    10804 lần/s |  0.044 GB/s | trễ trung vị   0.091 ms, 99%   0.116 | CPU   2.7 us mỗi lần
+   4 KB | sâu   1 | bất đồng bộ |     9918 lần/s |  0.041 GB/s | trễ trung vị   0.091 ms, 99%   0.113 | CPU   2.7 us mỗi lần
+   4 KB | sâu   2 | nhóm luồng |    20336 lần/s |  0.083 GB/s | trễ trung vị   0.095 ms, 99%   0.139 | CPU   3.0 us mỗi lần
+   4 KB | sâu   2 | bất đồng bộ |    17176 lần/s |  0.070 GB/s | trễ trung vị   0.096 ms, 99%   0.135 | CPU   2.8 us mỗi lần
+   4 KB | sâu   4 | nhóm luồng |    35576 lần/s |  0.146 GB/s | trễ trung vị   0.109 ms, 99%   0.169 | CPU   3.2 us mỗi lần
+   4 KB | sâu   4 | bất đồng bộ |    32227 lần/s |  0.132 GB/s | trễ trung vị   0.110 ms, 99%   0.170 | CPU   2.6 us mỗi lần
+   4 KB | sâu   8 | nhóm luồng |    53468 lần/s |  0.219 GB/s | trễ trung vị   0.146 ms, 99%   0.238 | CPU   3.4 us mỗi lần
+   4 KB | sâu   8 | bất đồng bộ |    42587 lần/s |  0.174 GB/s | trễ trung vị   0.142 ms, 99%   0.230 | CPU   2.7 us mỗi lần
+   4 KB | sâu  16 | nhóm luồng |    72292 lần/s |  0.296 GB/s | trễ trung vị   0.218 ms, 99%   0.328 | CPU   4.7 us mỗi lần
+   4 KB | sâu  16 | bất đồng bộ |    66082 lần/s |  0.271 GB/s | trễ trung vị   0.220 ms, 99%   0.329 | CPU   2.9 us mỗi lần
+   4 KB | sâu  32 | nhóm luồng |    80113 lần/s |  0.328 GB/s | trễ trung vị   0.397 ms, 99%   0.511 | CPU   4.9 us mỗi lần
+   4 KB | sâu  32 | bất đồng bộ |    75813 lần/s |  0.311 GB/s | trễ trung vị   0.396 ms, 99%   0.518 | CPU   3.0 us mỗi lần
+   4 KB | sâu  64 | nhóm luồng |    80061 lần/s |  0.328 GB/s | trễ trung vị   0.766 ms, 99%   1.982 | CPU   4.1 us mỗi lần
+   4 KB | sâu  64 | bất đồng bộ |    76646 lần/s |  0.314 GB/s | trễ trung vị   0.768 ms, 99%   1.848 | CPU   2.8 us mỗi lần
+   4 KB | sâu 128 | nhóm luồng |    80765 lần/s |  0.331 GB/s | trễ trung vị   1.529 ms, 99%   4.068 | CPU   4.2 us mỗi lần
+   4 KB | sâu 128 | bất đồng bộ |    79112 lần/s |  0.324 GB/s | trễ trung vị   1.537 ms, 99%   4.101 | CPU   2.8 us mỗi lần
+2048 KB | sâu   1 | nhóm luồng |      209 lần/s |  0.438 GB/s | trễ trung vị   4.779 ms, 99%   4.978 | CPU  35.8 us mỗi lần
+2048 KB | sâu   1 | bất đồng bộ |      206 lần/s |  0.433 GB/s | trễ trung vị   4.783 ms, 99%   4.922 | CPU  32.4 us mỗi lần
+2048 KB | sâu   2 | nhóm luồng |      239 lần/s |  0.501 GB/s | trễ trung vị   8.369 ms, 99%   8.891 | CPU  29.7 us mỗi lần
+2048 KB | sâu   2 | bất đồng bộ |      225 lần/s |  0.472 GB/s | trễ trung vị   8.370 ms, 99%   8.989 | CPU  24.8 us mỗi lần
+2048 KB | sâu   4 | nhóm luồng |      254 lần/s |  0.533 GB/s | trễ trung vị  15.719 ms, 99%  16.297 | CPU  34.4 us mỗi lần
+2048 KB | sâu   4 | bất đồng bộ |      250 lần/s |  0.524 GB/s | trễ trung vị  15.691 ms, 99%  17.693 | CPU  21.8 us mỗi lần
+2048 KB | sâu   8 | nhóm luồng |      260 lần/s |  0.545 GB/s | trễ trung vị  30.752 ms, 99%  33.496 | CPU  44.2 us mỗi lần
+2048 KB | sâu   8 | bất đồng bộ |      257 lần/s |  0.540 GB/s | trễ trung vị  30.723 ms, 99%  33.752 | CPU  33.8 us mỗi lần
+2048 KB | sâu  16 | nhóm luồng |      260 lần/s |  0.545 GB/s | trễ trung vị  61.503 ms, 99%  63.992 | CPU  43.4 us mỗi lần
+2048 KB | sâu  16 | bất đồng bộ |      258 lần/s |  0.542 GB/s | trễ trung vị  61.562 ms, 99%  63.741 | CPU  34.2 us mỗi lần
+2048 KB | sâu  32 | nhóm luồng |      259 lần/s |  0.544 GB/s | trễ trung vị 118.497 ms, 99% 281.583 | CPU  35.2 us mỗi lần
+2048 KB | sâu  32 | bất đồng bộ |      259 lần/s |  0.543 GB/s | trễ trung vị 117.018 ms, 99% 308.599 | CPU  29.4 us mỗi lần

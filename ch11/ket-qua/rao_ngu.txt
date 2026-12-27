@@ -1,0 +1,5 @@
+ 2 luồng | vùng rỗng 5.30 us | rào 2.53 us
+ 4 luồng | vùng rỗng 7.74 us | rào 3.75 us
+ 8 luồng | vùng rỗng 9.07 us | rào 4.48 us
+16 luồng | vùng rỗng 13.83 us | rào 7.51 us
+24 luồng | vùng rỗng 20.10 us | rào 11.25 us

@@ -1,0 +1,8 @@
+2040 token, bỏ 510 token đầu khi tính trung bình
+ 32 chuyên gia mỗi tầng |   2.5 GB | trượt  23.7% |   75.7 lần đọc mỗi token |  148.9 MB | chờ SSD  273.2 ms
+ 64 chuyên gia mỗi tầng |   5.0 GB | trượt  12.0% |   38.3 lần đọc mỗi token |   75.4 MB | chờ SSD  138.4 ms
+ 96 chuyên gia mỗi tầng |   7.6 GB | trượt   6.2% |   19.9 lần đọc mỗi token |   39.2 MB | chờ SSD   72.0 ms
+128 chuyên gia mỗi tầng |  10.1 GB | trượt   3.2% |   10.2 lần đọc mỗi token |   20.0 MB | chờ SSD   36.8 ms
+160 chuyên gia mỗi tầng |  12.6 GB | trượt   1.4% |    4.5 lần đọc mỗi token |    8.8 MB | chờ SSD   16.1 ms
+192 chuyên gia mỗi tầng |  15.1 GB | trượt   0.5% |    1.6 lần đọc mỗi token |    3.2 MB | chờ SSD    6.0 ms
+224 chuyên gia mỗi tầng |  17.6 GB | trượt   0.3% |    1.0 lần đọc mỗi token |    1.9 MB | chờ SSD    3.5 ms
