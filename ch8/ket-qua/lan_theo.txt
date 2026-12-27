@@ -1,0 +1,30 @@
+vị trí 2047, tầng 7: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 11: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 15: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 19: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 23: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 27: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 31: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 35: danh sách rỗng, đọc mọi token
+vị trí 2047, tầng 39: danh sách rỗng, đọc mọi token
+#1 tools/dynamic_engram_cli.cpp:1107
+vị trí 2050, tầng 3: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 7: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 11: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 15: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 19: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 23: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 27: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 31: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 35: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2050, tầng 39: chọn 2051 token, cuối danh sách [2047, 2048, 2049, 2050], bỏ 0 khối, bắt đầu ở token []
+vị trí 2075, tầng 3: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [920, 1004, 1140, 1156, 1268, 1340, 1384]
+vị trí 2075, tầng 7: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [596, 628, 1000, 1936, 1948, 1988, 1992]
+vị trí 2075, tầng 11: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [624, 628, 1004, 1264, 1292, 1368, 1880]
+vị trí 2075, tầng 15: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [1032, 1068, 1264, 1336, 1360, 1372, 1376]
+vị trí 2075, tầng 19: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [144, 308, 1084, 1536, 1548, 1568, 1592]
+vị trí 2075, tầng 23: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [248, 308, 588, 1124, 1140, 1144, 1264]
+vị trí 2075, tầng 27: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [212, 220, 620, 624, 1124, 1132, 1200]
+vị trí 2075, tầng 31: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [588, 620, 624, 1124, 1200, 1244, 1264]
+vị trí 2075, tầng 35: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [588, 592, 620, 804, 1124, 1244, 1264]
+vị trí 2075, tầng 39: chọn 2048 token, cuối danh sách [2072, 2073, 2074, 2075], bỏ 7 khối, bắt đầu ở token [628, 1124, 1364, 1544, 1952, 1972, 2024]

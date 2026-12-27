@@ -1,0 +1,29 @@
+== Chọn khối: d = 2, hai đầu Query, khóa thô của 14 token
+khối 0 (token 0-3): trung bình [1.0, 0.0], chuẩn hóa [1.4142, 0.0], từng đầu [1.4142, -0.8485], điểm 1.0000, điểm nếu không có ReLU 0.4000
+khối 1 (token 4-7): trung bình [0.0, 2.0], chuẩn hóa [0.0, 1.4142], từng đầu [0.0, 1.1314], điểm 0.8000, điểm nếu không có ReLU 0.8000
+khối 2 (token 8-11): trung bình [1.0, 1.0], chuẩn hóa [1.0, 1.0], từng đầu [1.0, 0.2], điểm 0.8485, điểm nếu không có ReLU 0.8485
+khối được chọn [0, 2] -> token [0, 1, 2, 3, 8, 9, 10, 11, 12, 13]
+== Phép quay: cặp số (1; 0), tần số góc 0,5
+Query ở 3, Key ở 1: (0.0707, 0.9975) . (0.8776, 0.4794) = 0.5403; cos(2 * 0,5) = 0.5403
+Query ở 10, Key ở 8: (0.2837, -0.9589) . (-0.6536, -0.7568) = 0.5403; cos(2 * 0,5) = 0.5403
+Query ở 10, Key ở 3: (0.2837, -0.9589) . (0.0707, 0.9975) = -0.9365; cos(7 * 0,5) = -0.9365
+== Bước sóng của 32 cặp trong Qwen4 (theta = 10^7, 64 chiều)
+cặp 0: tần số góc 1, chu kỳ 6.3 token
+cặp 8: tần số góc 0.01778, chu kỳ 353.3 token
+cặp 16: tần số góc 0.0003162, chu kỳ 19,869.2 token
+cặp 24: tần số góc 5.623e-06, chu kỳ 1,117,325.9 token
+cặp 31: tần số góc 1.655e-07, chu kỳ 37,969,062.0 token
+== INT8 một vector
+hệ số 0.01 mã [80, -127, 33, 0] giải nén [0.8, -1.27, 0.33, 0.0] sai số [0.0, 0.0, 0.004, 0.004]
+SNR 48.69 dB
+== Bộ nhớ mỗi token, 10 tầng
+INT8 + hệ số FP16 10320 byte
+FP16 20480 byte
+FP32 40960 byte
+16 đầu KV, INT8 81920 byte
+khóa gộp 640.0 byte
+2048 token: KV 21.1 MB, khóa gộp 1.3 MB; đọc mỗi token sinh ra: đầy đủ 21.1 MB, thưa 22.5 MB
+8192 token: KV 84.5 MB, khóa gộp 5.2 MB; đọc mỗi token sinh ra: đầy đủ 84.5 MB, thưa 26.4 MB
+32768 token: KV 338.2 MB, khóa gộp 21.0 MB; đọc mỗi token sinh ra: đầy đủ 338.2 MB, thưa 42.1 MB
+262144 token: KV 2705.3 MB, khóa gộp 167.8 MB; đọc mỗi token sinh ra: đầy đủ 2705.3 MB, thưa 188.9 MB
+1048576 token: KV 10821.3 MB, khóa gộp 671.1 MB; đọc mỗi token sinh ra: đầy đủ 10821.3 MB, thưa 692.2 MB

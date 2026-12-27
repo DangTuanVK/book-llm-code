@@ -1,0 +1,12 @@
+văn bản 0
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 62 / 327680 (0.02%); số vị trí trùng hết 578; khối sai kém ngưỡng nhiều nhất 0.0002 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 74 / 327680 (0.02%); số vị trí trùng hết 567; khối sai kém ngưỡng nhiều nhất 0.0002 khoảng điểm (cao nhất - ngưỡng)
+văn bản 1
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 62 / 327680 (0.02%); số vị trí trùng hết 578; khối sai kém ngưỡng nhiều nhất 0.0002 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 78 / 327680 (0.02%); số vị trí trùng hết 562; khối sai kém ngưỡng nhiều nhất 0.0002 khoảng điểm (cao nhất - ngưỡng)
+văn bản 2
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 57 / 327680 (0.02%); số vị trí trùng hết 583; khối sai kém ngưỡng nhiều nhất 0.0003 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 82 / 327680 (0.03%); số vị trí trùng hết 558; khối sai kém ngưỡng nhiều nhất 0.0003 khoảng điểm (cao nhất - ngưỡng)
+văn bản 3
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 54 / 327680 (0.02%); số vị trí trùng hết 588; khối sai kém ngưỡng nhiều nhất 0.0002 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 82 / 327680 (0.03%); số vị trí trùng hết 559; khối sai kém ngưỡng nhiều nhất 0.0003 khoảng điểm (cao nhất - ngưỡng)

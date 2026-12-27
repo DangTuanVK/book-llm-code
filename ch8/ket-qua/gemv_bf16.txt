@@ -1,0 +1,2 @@
+BF16: 0.263 ms (trung vị của 300 lần), 7.96 GB/s
+Q8_0: 0.046 ms (trung vị của 300 lần), 24.30 GB/s

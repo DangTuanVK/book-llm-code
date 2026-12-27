@@ -1,0 +1,6 @@
+3 index_qk_proj [640, 2048] BF16
+3 k_layernorm [128] BF16
+3 q_layernorm [128] BF16
+23 index_qk_proj [640, 2048] BF16
+23 k_layernorm [128] BF16
+23 q_layernorm [128] BF16
