@@ -1,0 +1,15 @@
+N100 và Xeon 4 luồng, en_tech      | top-1 97.0% | KL 0.0578, sàn 1e-3 0.0448 | lệch logit lớn nhất 5.804 | cách biệt logit 1-2 ở chỗ lệch: 1.18
+N100 và Xeon 8 luồng, en_tech      | top-1 97.0% | KL 0.0578, sàn 1e-3 0.0448 | lệch logit lớn nhất 5.804 | cách biệt logit 1-2 ở chỗ lệch: 1.18
+N100 và Xeon 24 luồng, en_tech     | top-1 97.0% | KL 0.0578, sàn 1e-3 0.0448 | lệch logit lớn nhất 5.804 | cách biệt logit 1-2 ở chỗ lệch: 1.18
+N100 và Xeon 24 luồng, pl_eng      | top-1 96.5% | KL 0.0792, sàn 1e-3 0.0368 | lệch logit lớn nhất 5.182 | cách biệt logit 1-2 ở chỗ lệch: 0.03
+N100 và Xeon 24 luồng, code        | top-1 92.5% | KL 0.0141, sàn 1e-3 0.0093 | lệch logit lớn nhất 3.558 | cách biệt logit 1-2 ở chỗ lệch: 0.05
+Xeon: 4 và 24 luồng, en_tech       | top-1 100.0% | KL 0.0000, sàn 1e-3 -0.0012 | lệch logit lớn nhất 0.000 | cách biệt logit 1-2 ở chỗ lệch: 0.00
+Xeon: lặp lại 24 luồng             | top-1 100.0% | KL 0.0000, sàn 1e-3 -0.0012 | lệch logit lớn nhất 0.000 | cách biệt logit 1-2 ở chỗ lệch: 0.00
+Xeon: native và lai, en_tech       | top-1 63.5% | KL 2.4360, sàn 1e-3 1.0378 | lệch logit lớn nhất 12.601 | cách biệt logit 1-2 ở chỗ lệch: 1.28
+Xeon: native và a28, en_tech       | top-1 68.0% | KL 1.4558, sàn 1e-3 0.8175 | lệch logit lớn nhất 12.989 | cách biệt logit 1-2 ở chỗ lệch: 1.28
+Xeon: native và lai, pl_eng        | top-1 68.0% | KL 3.3366, sàn 1e-3 1.2215 | lệch logit lớn nhất 16.826 | cách biệt logit 1-2 ở chỗ lệch: 1.39
+Xeon: native và a28, pl_eng        | top-1 68.5% | KL 2.5959, sàn 1e-3 1.0133 | lệch logit lớn nhất 16.921 | cách biệt logit 1-2 ở chỗ lệch: 1.34
+Xeon: native và lai, code          | top-1 77.0% | KL 0.7100, sàn 1e-3 0.4446 | lệch logit lớn nhất 11.987 | cách biệt logit 1-2 ở chỗ lệch: 1.04
+Xeon: native và a28, code          | top-1 81.0% | KL 0.5264, sàn 1e-3 0.3421 | lệch logit lớn nhất 10.813 | cách biệt logit 1-2 ở chỗ lệch: 0.92
+lai: 256 và 144 chuyên gia         | top-1 89.5% | KL 0.1713, sàn 1e-3 0.0741 | lệch logit lớn nhất 5.687 | cách biệt logit 1-2 ở chỗ lệch: 0.17
+a28: 256 và 144 chuyên gia         | top-1 89.0% | KL 0.2143, sàn 1e-3 0.1002 | lệch logit lớn nhất 4.242 | cách biệt logit 1-2 ở chỗ lệch: 0.66

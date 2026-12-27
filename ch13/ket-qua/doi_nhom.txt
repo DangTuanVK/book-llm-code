@@ -1,0 +1,11 @@
+ 4 rồi  4 luồng: 2.7 us mỗi cặp vùng
+ 2 rồi  4 luồng: 33.1 us mỗi cặp vùng
+ 4 rồi  4 luồng: 2.8 us mỗi cặp vùng
+ 8 rồi  8 luồng: 3.5 us mỗi cặp vùng
+ 2 rồi  8 luồng: 108.2 us mỗi cặp vùng
+ 4 rồi  8 luồng: 60.7 us mỗi cặp vùng
+ 8 rồi  8 luồng: 3.4 us mỗi cặp vùng
+24 rồi 24 luồng: 9.3 us mỗi cặp vùng
+ 2 rồi 24 luồng: 895.9 us mỗi cặp vùng
+ 4 rồi 24 luồng: 703.1 us mỗi cặp vùng
+ 8 rồi 24 luồng: 591.8 us mỗi cặp vùng

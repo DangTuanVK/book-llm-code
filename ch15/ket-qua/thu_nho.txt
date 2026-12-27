@@ -1,0 +1,18 @@
+== điểm của câu 'Máy LT-4170 thay lọc bụi', N = 8 × 16 = 128 cửa sổ
+máy: df 3 idf 3.4965 hệ số 1 đóng góp 3.4965
+thay: df 2 idf 3.7766 hệ số 1 đóng góp 3.7766
+lọc: df 1 idf 4.1744 hệ số 1 đóng góp 4.1744
+bụi: df 1 idf 4.1744 hệ số 1 đóng góp 4.1744
+lt-4170: df 1 idf 4.1744 hệ số 2.6 đóng góp 10.8534
+tổng 26.4753
+== xoay lại khóa, một cặp chiều, 0,5 rad mỗi vị trí
+k tại 2: [-1.1426, 1.9221]  k tại 7: [-0.2349, -2.2237]
+q tại 4 với k tại 2: 4.6856 | q tại 9 với k tại 7: 4.6856 | q tại 9 với khóa cũ chưa xoay lại: -4.7982
+sai số tương đối sau ba lần lượng tử: 0.00477  sau một lần: 0.00325
+== hợp trạng thái S <- rho S (I - b k k^T) + b v k^T, rho = 0,9, b = 0,5, S là vectơ hàng
+S_A [1.038, 0.184] S_B [-0.724, 0.807] M_B [[0.5508, -0.1944], [-0.0972, 0.3321]]
+S_AB [-0.1702, 0.6663] S_A M_B + S_B [-0.1702, 0.6663] S_A + S_B [0.314, 0.991]
+== chi phí
+KV 10320 byte mỗi token = 10.08 KiB; đoạn 160 token 1.57 MiB; trạng thái 30 MiB = 3048 token KV
+tệp .engram_delta 4096 xô: 16.0 MiB; phần dùng mỗi xô 2208 byte, 53.9 %
+xác suất một trigram bị trùng xô, n mục trong 4096 xô: {400: 0.093, 1000: 0.216, 4096: 0.632, 10000: 0.913} | số xô có dữ liệu {400: 381, 1000: 887, 4096: 2589, 10000: 3740}

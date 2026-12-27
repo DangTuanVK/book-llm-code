@@ -1,0 +1,19 @@
+chuẩn bị x,  512 phần tử: 2.87 us
+chuẩn bị x, 2048 phần tử: 10.98 us
+chuẩn bị x, 4096 phần tử: 21.86 us
+A2-4L  | 2.0625 bit | 1 luồng, trong cache: 79.5 tỷ trọng số/s, 20.5 GB/s
+A2-4L  |  1 luồng, từng chuyên gia trong RAM: 48.0 tỷ trọng số/s, 12.4 GB/s
+A2-8L  | 3.0625 bit | 1 luồng, trong cache: 40.2 tỷ trọng số/s, 15.4 GB/s
+A2-8L  |  1 luồng, từng chuyên gia trong RAM: 24.6 tỷ trọng số/s, 9.4 GB/s
+Q4_K   | 4.5000 bit | 1 luồng, trong cache: 18.7 tỷ trọng số/s, 10.5 GB/s
+Q4_K   |  1 luồng, từng chuyên gia trong RAM: 13.9 tỷ trọng số/s, 7.8 GB/s
+Q8_0   | 8.5000 bit | 1 luồng, trong cache: 21.9 tỷ trọng số/s, 23.2 GB/s
+Q8_0   |  1 luồng, từng chuyên gia trong RAM: 11.1 tỷ trọng số/s, 11.8 GB/s
+A2-4L  |  8 luồng, từng chuyên gia trong RAM: 144.6 tỷ trọng số/s, 37.3 GB/s
+A2-8L  |  8 luồng, từng chuyên gia trong RAM: 82.4 tỷ trọng số/s, 31.6 GB/s
+Q4_K   |  8 luồng, từng chuyên gia trong RAM: 47.0 tỷ trọng số/s, 26.4 GB/s
+Q8_0   |  8 luồng, từng chuyên gia trong RAM: 41.8 tỷ trọng số/s, 44.4 GB/s
+A2-4L  | 24 luồng, từng chuyên gia trong RAM: 154.6 tỷ trọng số/s, 39.9 GB/s
+A2-8L  | 24 luồng, từng chuyên gia trong RAM: 105.1 tỷ trọng số/s, 40.2 GB/s
+Q4_K   | 24 luồng, từng chuyên gia trong RAM: 80.0 tỷ trọng số/s, 45.0 GB/s
+Q8_0   | 24 luồng, từng chuyên gia trong RAM: 60.7 tỷ trọng số/s, 64.5 GB/s

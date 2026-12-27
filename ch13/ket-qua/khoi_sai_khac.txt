@@ -1,0 +1,26 @@
+# hoi_dap_vi, 240 token, 8 luồng
+B 1 | ngân sách  0 | 67.7 ms mỗi lượt, 1.00 lần B = 1 | attention 20.4 trộn 12.4 engram 1.0 MoE 23.9 đầu ra 10.0 | chuyên gia mỗi tầng 8.0
+B 1 | ngân sách  0 | 63.7 ms mỗi lượt, 0.94 lần B = 1 | attention 19.4 trộn 11.2 engram 0.9 MoE 23.1 đầu ra 9.0 | chuyên gia mỗi tầng 8.0 | trùng top-1 240/240, KL -0.00000
+B 2 | ngân sách  0 | 106.4 ms mỗi lượt, 1.57 lần B = 1 | attention 38.7 trộn 15.0 engram 1.2 MoE 32.9 đầu ra 18.5 | chuyên gia mỗi tầng 16.0 | trùng top-1 199/240, KL 0.17020
+B 3 | ngân sách  0 | 140.3 ms mỗi lượt, 2.07 lần B = 1 | attention 44.6 trộn 18.3 engram 2.3 MoE 44.2 đầu ra 30.8 | chuyên gia mỗi tầng 24.0 | trùng top-1 198/240, KL 0.15627
+B 4 | ngân sách  0 | 142.6 ms mỗi lượt, 2.11 lần B = 1 | attention 39.2 trộn 16.9 engram 2.7 MoE 48.4 đầu ra 35.3 | chuyên gia mỗi tầng 32.0 | trùng top-1 193/240, KL 0.20110
+B 4 | ngân sách 16 | 142.1 ms mỗi lượt, 2.10 lần B = 1 | attention 40.0 trộn 16.9 engram 2.7 MoE 45.4 đầu ra 37.0 | chuyên gia mỗi tầng 32.0 | trùng top-1 191/240, KL 0.29478
+B 5 | ngân sách  0 | 166.9 ms mỗi lượt, 2.46 lần B = 1 | attention 40.8 trộn 21.5 engram 3.3 MoE 55.8 đầu ra 45.2 | chuyên gia mỗi tầng 40.0 | trùng top-1 198/240, KL 0.15848
+B 5 | ngân sách 16 | 159.7 ms mỗi lượt, 2.36 lần B = 1 | attention 40.0 trộn 21.8 engram 3.4 MoE 48.9 đầu ra 45.6 | chuyên gia mỗi tầng 40.0 | trùng top-1 184/240, KL 0.36598
+B 6 | ngân sách  0 | 228.3 ms mỗi lượt, 3.37 lần B = 1 | attention 59.3 trộn 33.6 engram 5.0 MoE 66.9 đầu ra 63.3 | chuyên gia mỗi tầng 48.0 | trùng top-1 197/240, KL 0.17355
+B 6 | ngân sách 16 | 178.4 ms mỗi lượt, 2.64 lần B = 1 | attention 41.8 trộn 24.9 engram 4.1 MoE 52.6 đầu ra 54.8 | chuyên gia mỗi tầng 48.0 | trùng top-1 173/240, KL 0.51948
+B 8 | ngân sách  0 | 220.2 ms mỗi lượt, 3.25 lần B = 1 | attention 40.6 trộn 26.1 engram 5.2 MoE 77.1 đầu ra 70.6 | chuyên gia mỗi tầng 64.0 | trùng top-1 198/240, KL 0.18157
+B 8 | ngân sách 16 | 210.5 ms mỗi lượt, 3.11 lần B = 1 | attention 43.0 trộn 28.6 engram 5.4 MoE 61.1 đầu ra 72.3 | chuyên gia mỗi tầng 64.0 | trùng top-1 171/240, KL 0.62420
+# ma_moi, 240 token, 8 luồng
+B 1 | ngân sách  0 | 71.5 ms mỗi lượt, 1.00 lần B = 1 | attention 21.2 trộn 12.3 engram 1.0 MoE 27.0 đầu ra 10.0 | chuyên gia mỗi tầng 8.0
+B 1 | ngân sách  0 | 78.2 ms mỗi lượt, 1.09 lần B = 1 | attention 22.5 trộn 13.0 engram 1.0 MoE 31.5 đầu ra 10.2 | chuyên gia mỗi tầng 8.0 | trùng top-1 240/240, KL 0.00000
+B 2 | ngân sách  0 | 116.0 ms mỗi lượt, 1.62 lần B = 1 | attention 41.4 trộn 15.6 engram 1.4 MoE 37.4 đầu ra 20.1 | chuyên gia mỗi tầng 16.0 | trùng top-1 234/240, KL 0.02432
+B 3 | ngân sách  0 | 137.7 ms mỗi lượt, 1.93 lần B = 1 | attention 43.4 trộn 17.4 engram 2.3 MoE 44.4 đầu ra 30.0 | chuyên gia mỗi tầng 24.0 | trùng top-1 229/240, KL 0.03346
+B 4 | ngân sách  0 | 149.1 ms mỗi lượt, 2.09 lần B = 1 | attention 39.8 trộn 17.0 engram 2.7 MoE 52.7 đầu ra 36.7 | chuyên gia mỗi tầng 32.0 | trùng top-1 234/240, KL 0.02142
+B 4 | ngân sách 16 | 151.3 ms mỗi lượt, 2.12 lần B = 1 | attention 44.9 trộn 19.4 engram 3.2 MoE 44.9 đầu ra 39.0 | chuyên gia mỗi tầng 32.0 | trùng top-1 230/240, KL 0.06959
+B 5 | ngân sách  0 | 194.7 ms mỗi lượt, 2.72 lần B = 1 | attention 51.4 trộn 26.2 engram 3.9 MoE 61.7 đầu ra 51.2 | chuyên gia mỗi tầng 40.0 | trùng top-1 231/240, KL 0.02697
+B 5 | ngân sách 16 | 161.1 ms mỗi lượt, 2.25 lần B = 1 | attention 41.8 trộn 22.2 engram 3.5 MoE 47.2 đầu ra 46.4 | chuyên gia mỗi tầng 40.0 | trùng top-1 227/240, KL 0.10545
+B 6 | ngân sách  0 | 227.6 ms mỗi lượt, 3.18 lần B = 1 | attention 55.4 trộn 30.8 engram 4.7 MoE 75.2 đầu ra 61.2 | chuyên gia mỗi tầng 48.0 | trùng top-1 229/240, KL 0.02599
+B 6 | ngân sách 16 | 219.7 ms mỗi lượt, 3.07 lần B = 1 | attention 60.5 trộn 32.1 engram 5.0 MoE 59.5 đầu ra 62.5 | chuyên gia mỗi tầng 48.0 | trùng top-1 219/240, KL 0.16100
+B 8 | ngân sách  0 | 289.5 ms mỗi lượt, 4.05 lần B = 1 | attention 68.0 trộn 41.2 engram 7.7 MoE 90.0 đầu ra 81.7 | chuyên gia mỗi tầng 64.0 | trùng top-1 230/240, KL 0.02611
+B 8 | ngân sách 16 | 230.4 ms mỗi lượt, 3.22 lần B = 1 | attention 59.4 trộn 34.4 engram 6.4 MoE 57.4 đầu ra 72.7 | chuyên gia mỗi tầng 64.0 | trùng top-1 214/240, KL 0.26356

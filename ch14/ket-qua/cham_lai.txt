@@ -1,0 +1,15 @@
+chạy lại/en_tech | n=200 | top-1 97.0% | KL 0.0578 | tỉ số ppl của công cụ 1.042 trên 200 vị trí; loại 0 vị trí; cận dưới khi tính cả các vị trí này 1.042 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 1.18
+hybrid/en_tech   | n=200 | top-1 62.5% | KL 2.4863 | tỉ số ppl của công cụ 2.411 trên 187 vị trí; loại 13 vị trí; cận dưới khi tính cả các vị trí này 2.920 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 1.23
+safe/en_tech     | n=200 | top-1 65.5% | KL 1.5934 | tỉ số ppl của công cụ 2.352 trên 194 vị trí; loại 6 vị trí; cận dưới khi tính cả các vị trí này 2.599 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 1.33
+chạy lại/pl_eng  | n=200 | top-1 96.5% | KL 0.0792 | tỉ số ppl của công cụ 1.025 trên 200 vị trí; loại 0 vị trí; cận dưới khi tính cả các vị trí này 1.025 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 0.03
+hybrid/pl_eng    | n=200 | top-1 66.0% | KL 3.0625 | tỉ số ppl của công cụ 2.228 trên 183 vị trí; loại 17 vị trí; cận dưới khi tính cả các vị trí này 2.938 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 1.93
+safe/pl_eng      | n=200 | top-1 69.5% | KL 2.9587 | tỉ số ppl của công cụ 1.897 trên 183 vị trí; loại 17 vị trí; cận dưới khi tính cả các vị trí này 2.837 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 1.38
+chạy lại/code    | n=200 | top-1 92.5% | KL 0.0141 | tỉ số ppl của công cụ 1.015 trên 200 vị trí; loại 0 vị trí; cận dưới khi tính cả các vị trí này 1.015 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 0.05
+hybrid/code      | n=200 | top-1 76.0% | KL 0.6675 | tỉ số ppl của công cụ 1.586 trên 199 vị trí; loại 1 vị trí; cận dưới khi tính cả các vị trí này 1.626 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 0.86
+safe/code        | n=200 | top-1 76.5% | KL 0.5404 | tỉ số ppl của công cụ 1.461 trên 199 vị trí; loại 1 vị trí; cận dưới khi tính cả các vị trí này 1.500 | cách biệt logit 1-2 của bản gốc ở chỗ lệch: trung vị 0.50
+
+tổng hợp, từ điển 5.000 token: nhiễu | KL đầy đủ | KL 20 token đầu, sàn 1e-12 | KL 20 token đầu, sàn 1e-3
+  0.2 | 0.0200 | 1.4531 | 0.2112
+  0.5 | 0.1197 | 3.4914 | 0.5475
+  1.0 | 0.5018 | 8.0150 | 1.3923
+  2.0 | 1.8806 | 16.3416 | 2.8549

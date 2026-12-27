@@ -1,0 +1,8 @@
+# 946 token, 829 xô có dữ liệu trong 4096, tệp 16785408 byte, độ bất ngờ trung bình 0.500
+không tài liệu | đúng 4/12 | log xác suất đáp án -1.934
+chỉ .engram_delta | đúng 3/12 | log xác suất đáp án -1.589 | trúng 96/947 token | KL so với không tài liệu 0.2507
+chèn văn bản | đúng 12/12 | log xác suất đáp án -0.001
+# 946 token, 829 xô có dữ liệu trong 4096, tệp 16785408 byte, độ bất ngờ trung bình 0.500
+không tài liệu | đúng 4/12 | log xác suất đáp án -2.048
+chỉ .engram_delta | đúng 4/12 | log xác suất đáp án -2.315 | trúng 92/877 token | KL so với không tài liệu 0.3354
+chèn văn bản | đúng 12/12 | log xác suất đáp án -0.001

@@ -1,0 +1,52 @@
+INCLUDE            n=550 | Qwen4 72.2 [68.3; 75.8] | Gemma 4 81.5 [78.0; 84.5] | cùng đúng 368, chỉ Q 29, chỉ G 80, cùng sai 73 | hiệu +9.3 ± 3.6 (cặp), ± 5.0 (coi như độc lập) | p = 1.08e-06
+Belebele           n=900 | Qwen4 90.8 [88.7; 92.5] | Gemma 4 91.6 [89.6; 93.2] | cùng đúng 785, chỉ Q 32, chỉ G 39, cùng sai 44 | hiệu +0.8 ± 1.8 (cặp), ± 2.6 (coi như độc lập) | p = 0.477
+
+không tách được đáp án: {'Qwen4': 3, 'Gemma 4': 14}
+   inc2 C | Q: '**C. Cơ cấu khối lượng hàng hóa luân chuyển phân' | G: 'Vì bạn không cung cấp hình ảnh biểu đồ đi kèm,'
+   inc83 C | Q: '**C**' | G: 'Vì bạn không cung cấp hình ảnh biểu đồ đi kèm,'
+   inc85 C | Q: '**A**' | G: 'Vì bạn không cung cấp hình ảnh biểu đồ đi kèm,'
+   inc96 A | Q: '**B**' | G: 'Vì bạn không cung cấp hình ảnh biểu đồ đi kèm,'
+   inc194 B | Q: '**D**' | G: 'Do bạn không cung cấp hình ảnh biểu đồ đi kèm,'
+   inc202 D | Q: '**D**' | G: 'Do bạn không cung cấp hình ảnh biểu đồ đi kèm,'
+   inc333 A | Q: 'A' | G: 'Không có đáp án đúng trong các lựa chọn trên vì cả'
+   inc506 B | Q: '# Phân tích hàm số $y = |x^3' | G: 'B'
+   inc522 A | Q: '**Phân tích:**\n\n**Bước 1: Mg' | G: 'D'
+   bel57 C | Q: 'Dựa vào nội dung đoạn văn, đám đông đã buộc' | G: 'B'
+   bel120 D | Q: 'D' | G: 'Không có đáp án đúng dựa trên thông tin trong đoạn văn'
+   bel131 C | Q: '**C. Quận North Harbor**\n\nĐoạn văn' | G: 'Không có đáp án chính xác dựa trên thông tin trong đoạn'
+   bel360 A | Q: '**C**' | G: 'Không có đáp án chính xác dựa trên nội dung đoạn văn'
+   bel473 A | Q: 'C' | G: 'Không có nhận định nào trong các phương án trên là không'
+   bel505 C | Q: '**C**' | G: 'Không có đáp án đúng trong các lựa chọn dựa trên đoạn'
+   bel613 D | Q: '**B**' | G: 'Dựa trên đoạn văn bản bạn cung cấp, không có'
+   bel818 A | Q: 'D' | G: 'None'
+coi mọi câu không tách được là đúng:
+INCLUDE            n=550 | Qwen4 72.5 [68.7; 76.1] | Gemma 4 82.7 [79.3; 85.7] | cùng đúng 373, chỉ Q 26, chỉ G 82, cùng sai 69 | hiệu +10.2 ± 3.6 (cặp), ± 4.9 (coi như độc lập) | p = 6.14e-08
+Belebele           n=900 | Qwen4 90.9 [88.8; 92.6] | Gemma 4 92.3 [90.4; 93.9] | cùng đúng 788, chỉ Q 30, chỉ G 43, cùng sai 39 | hiệu +1.4 ± 1.9 (cặp), ± 2.6 (coi như độc lập) | p = 0.16
+bỏ các câu không tách được:
+INCLUDE            n=541 | Qwen4 72.6 [68.7; 76.2] | Gemma 4 82.6 [79.2; 85.6] | cùng đúng 368, chỉ Q 25, chỉ G 79, cùng sai 69 | hiệu +10.0 ± 3.6 (cặp), ± 4.9 (coi như độc lập) | p = 1.05e-07
+Belebele           n=892 | Qwen4 91.3 [89.2; 92.9] | Gemma 4 92.4 [90.4; 93.9] | cùng đúng 785, chỉ Q 29, chỉ G 39, cùng sai 39 | hiệu +1.1 ± 1.8 (cặp), ± 2.5 (coi như độc lập) | p = 0.275
+
+phân bố đáp án:
+  đề {'A': 357, 'B': 389, 'C': 373, 'D': 331}
+  Qwen4 {'A': 331, 'B': 379, 'C': 357, 'D': 380, 'None': 3}
+  Gemma 4 {'A': 353, 'B': 406, 'C': 351, 'D': 326, 'None': 14}
+
+cỡ mẫu cần (so sánh cặp | hai mẫu độc lập, p quanh 0,85):
+  chênh 5 điểm: 387 | 800 mỗi mô hình
+  chênh 3 điểm: 1080 | 2222 mỗi mô hình
+  chênh 2 điểm: 2431 | 4998 mỗi mô hình
+  chênh 1 điểm: 9731 | 19992 mỗi mô hình
+
+bootstrap INCLUDE: hiệu [+5.6; +12.9]
+
+INCLUDE theo việc cần hình và theo môn:
+cần hình           n=87 | Qwen4 69.0 [58.6; 77.7] | Gemma 4 69.0 [58.6; 77.7] | cùng đúng 50, chỉ Q 10, chỉ G 10, cùng sai 17 | hiệu +0.0 ± 10.1 (cặp), ± 13.7 (coi như độc lập) | p = 1
+không cần hình     n=463 | Qwen4 72.8 [68.6; 76.6] | Gemma 4 83.8 [80.2; 86.9] | cùng đúng 318, chỉ Q 19, chỉ G 70, cùng sai 56 | hiệu +11.0 ± 3.9 (cặp), ± 5.3 (coi như độc lập) | p = 4.96e-08
+Geography          n=250 | Qwen4 72.0 [66.1; 77.2] | Gemma 4 80.0 [74.6; 84.5] | cùng đúng 164, chỉ Q 16, chỉ G 36, cùng sai 34 | hiệu +8.0 ± 5.6 (cặp), ± 7.5 (coi như độc lập) | p = 0.00779
+History            n=239 | Qwen4 70.7 [64.7; 76.1] | Gemma 4 82.0 [76.6; 86.4] | cùng đúng 157, chỉ Q 12, chỉ G 39, cùng sai 31 | hiệu +11.3 ± 5.7 (cặp), ± 7.6 (coi như độc lập) | p = 0.000198
+Engineering        n=22 | Qwen4 72.7 [51.8; 86.8] | Gemma 4 81.8 [61.5; 92.7] | cùng đúng 16, chỉ Q 0, chỉ G 2, cùng sai 4 | hiệu +9.1 ± 12.0 (cặp), ± 24.6 (coi như độc lập) | p = 0.5
+Culturology        n=11 | Qwen4 81.8 [52.3; 94.9] | Gemma 4 90.9 [62.3; 98.4] | cùng đúng 9, chỉ Q 0, chỉ G 1, cùng sai 1 | hiệu +9.1 ± 17.0 (cặp), ± 28.4 (coi như độc lập) | p = 1
+Physics            n=10 | Qwen4 80.0 [49.0; 94.3] | Gemma 4 80.0 [49.0; 94.3] | cùng đúng 7, chỉ Q 1, chỉ G 1, cùng sai 1 | hiệu +0.0 ± 27.7 (cặp), ± 35.1 (coi như độc lập) | p = 1
+Chemistry          n=8 | Qwen4 87.5 [52.9; 97.8] | Gemma 4 87.5 [52.9; 97.8] | cùng đúng 7, chỉ Q 0, chỉ G 0, cùng sai 1 | hiệu +0.0 ± 0.0 (cặp), ± 32.4 (coi như độc lập) | p = 1
+Biology            n=6 | Qwen4 83.3 [43.6; 97.0] | Gemma 4 83.3 [43.6; 97.0] | cùng đúng 5, chỉ Q 0, chỉ G 0, cùng sai 1 | hiệu +0.0 ± 0.0 (cặp), ± 42.2 (coi như độc lập) | p = 1
+Math               n=4 | Qwen4 75.0 [30.1; 95.4] | Gemma 4 100.0 [51.0; 100.0] | cùng đúng 3, chỉ Q 0, chỉ G 1, cùng sai 0 | hiệu +25.0 ± 42.4 (cặp), ± 42.4 (coi như độc lập) | p = 1

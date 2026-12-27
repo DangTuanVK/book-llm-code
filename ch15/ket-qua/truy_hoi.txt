@@ -1,0 +1,10 @@
+nguyên bản | 488 đoạn, 900 câu | có kết quả 747 (83.0%) | đúng đoạn 544 (60.4% số câu, 72.8% số lần có kết quả) | 12.35 ms mỗi câu
+chữ thường Unicode | 488 đoạn, 900 câu | có kết quả 756 (84.0%) | đúng đoạn 552 (61.3% số câu, 73.0% số lần có kết quả) | 12.36 ms mỗi câu
+BM25 tiếng | đúng đoạn đầu 754 (83.8%) | trong ba đoạn đầu 827 (91.9%) | MRR 0.884
+BM25 tiếng + cặp tiếng | đúng đoạn đầu 775 (86.1%) | trong ba đoạn đầu 836 (92.9%) | MRR 0.901
+chữ thường, bỏ tiếng phổ biến | 488 đoạn, 900 câu | có kết quả 689 (76.6%) | đúng đoạn 551 (61.2% số câu, 80.0% số lần có kết quả) | 6.29 ms mỗi câu
+nguyên bản | 8 đoạn, 24 câu | có kết quả 24 (100.0%) | đúng đoạn 24 (100.0% số câu, 100.0% số lần có kết quả) | 0.09 ms mỗi câu
+BM25 tiếng + cặp tiếng | đúng đoạn đầu 24 (100.0%) | trong ba đoạn đầu 24 (100.0%) | MRR 1.000
+# câu hỏi không liên quan (INCLUDE tiếng Việt)
+488 đoạn, 550 câu không liên quan | bị chèn 262 (47.6%)
+8 đoạn, 550 câu không liên quan | bị chèn 5 (0.9%)
