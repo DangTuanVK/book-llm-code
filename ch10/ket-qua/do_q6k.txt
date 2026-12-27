@@ -1,0 +1,1 @@
+120 vector, SNR (dB): x chính xác 32.92, engine 30.23, khối 32 32.13

@@ -15,6 +15,7 @@ tính từ thư mục gốc của kho sách. Sách đang được viết, nên k
 | `ch7/` | Gated DeltaNet: ví dụ tính tay, sức chứa, theo dõi ma trận trạng thái, thay từng thành phần, đo thời gian |
 | `ch8/` | Attention thưa QSA và KV cache: ví dụ tính tay, đối chiếu bộ chỉ mục với trọng số gốc, thay cách chọn token và số bit, đo thời gian theo độ dài |
 | `ch9/` | MoE, Engram và đầu ra: hàm băm, thống kê chuyên gia, thay từng thành phần, đọc SSD, phép sàng 1 bit |
+| `ch10/` | Kernel SIMD: đo độ trễ của lệnh, các bước tối ưu một tích vô hướng, kernel Q4_K, Q5_K, Q6_K và BF16 viết lại, kiểm tính đúng, đo trên cả mô hình |
 | `phuluc/` | Kiểm mã trích và dựng một chương (cần kho sách) |
 
 ## Chuẩn bị
@@ -22,8 +23,8 @@ tính từ thư mục gốc của kho sách. Sách đang được viết, nên k
 - Python 3.11, chỉ dùng thư viện chuẩn trừ khi đầu tệp ghi khác. Chương trình C++ cần GCC 13 và CPU có AVX-512 VNNI.
 - Mã nguồn được phân tích đặt ở `../code-llm/`, đúng commit trong `VERSIONS.md`; `microgpt.py` ở `../code-llm/microgpt/`
   hoặc đặt biến `MICROGPT`.
-- Chương 3 đến 9 cần mô hình Qwen4-35B-A3B dạng GGUF. Các script nhận đường dẫn qua tham số; `LC` là thư mục llama.cpp đã build.
-- Ngữ liệu của chương 4, 6, 7, 8 và 9 là Belebele (`facebook/belebele` trên Hugging Face, giấy phép CC BY-SA 4.0): lưu hai tệp
+- Chương 3 đến 10 cần mô hình Qwen4-35B-A3B dạng GGUF. Các script nhận đường dẫn qua tham số; `LC` là thư mục llama.cpp đã build.
+- Ngữ liệu của chương 4, 6, 7, 8, 9 và 10 là Belebele (`facebook/belebele` trên Hugging Face, giấy phép CC BY-SA 4.0): lưu hai tệp
   `eng_Latn` và `vie_Latn` thành `ch4/du-lieu/bel_en.jsonl` và `bel_vi.jsonl`. Dữ liệu này không nằm trong kho.
 
 ## Giấy phép

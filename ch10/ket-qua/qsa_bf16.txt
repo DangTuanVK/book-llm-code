@@ -1,0 +1,12 @@
+## 0
+thưa     512 token: QSA 1.823 ms (tứ phân vị 1.801-1.969), cả token 46.47 ms; bộ chỉ mục: khóa thô 1.174, Query phụ 0.000, chấm điểm và chọn 0.000 ms
+thưa    2020 token: QSA 3.239 ms (tứ phân vị 3.224-3.277), cả token 41.62 ms; bộ chỉ mục: khóa thô 1.133, Query phụ 0.000, chấm điểm và chọn 0.000 ms
+thưa    2100 token: QSA 9.848 ms (tứ phân vị 9.717-9.960), cả token 48.13 ms; bộ chỉ mục: khóa thô 1.188, Query phụ 4.515, chấm điểm và chọn 1.407 ms
+thưa    4096 token: QSA 10.577 ms (tứ phân vị 10.480-10.688), cả token 48.51 ms; bộ chỉ mục: khóa thô 1.195, Query phụ 4.518, chấm điểm và chọn 1.952 ms
+thưa    8192 token: QSA 11.260 ms (tứ phân vị 11.221-11.366), cả token 49.25 ms; bộ chỉ mục: khóa thô 1.191, Query phụ 4.534, chấm điểm và chọn 2.752 ms
+## bf16
+thưa     512 token: QSA 1.258 ms (tứ phân vị 1.229-1.370), cả token 46.08 ms; bộ chỉ mục: khóa thô 0.566, Query phụ 0.000, chấm điểm và chọn 0.000 ms
+thưa    2020 token: QSA 2.666 ms (tứ phân vị 2.648-2.705), cả token 41.21 ms; bộ chỉ mục: khóa thô 0.502, Query phụ 0.000, chấm điểm và chọn 0.000 ms
+thưa    2100 token: QSA 5.867 ms (tứ phân vị 5.832-5.899), cả token 44.51 ms; bộ chỉ mục: khóa thô 0.540, Query phụ 1.867, chấm điểm và chọn 1.401 ms
+thưa    4096 token: QSA 6.800 ms (tứ phân vị 6.771-6.846), cả token 45.41 ms; bộ chỉ mục: khóa thô 0.504, Query phụ 1.722, chấm điểm và chọn 1.976 ms
+thưa    8192 token: QSA 7.641 ms (tứ phân vị 7.635-7.660), cả token 45.92 ms; bộ chỉ mục: khóa thô 0.504, Query phụ 1.722, chấm điểm và chọn 2.781 ms

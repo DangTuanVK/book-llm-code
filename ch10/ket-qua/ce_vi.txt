@@ -1,0 +1,5 @@
+vi kernel_chon= 0: 1020 token, CE 3.0022, thay đổi +0.0000 ± 0.0000
+vi kernel_chon= 3: 1020 token, CE 2.9990, thay đổi -0.0032 ± 0.0098
+vi kernel_chon= 4: 1020 token, CE 3.0026, thay đổi +0.0004 ± 0.0022
+vi kernel_chon= 7: 1020 token, CE 2.9966, thay đổi -0.0056 ± 0.0097
+vi kernel_chon=15: 1020 token, CE 2.9966, thay đổi -0.0056 ± 0.0097

@@ -1,0 +1,5 @@
+en kernel_chon= 0: 1020 token, CE 2.9872, thay đổi +0.0000 ± 0.0000
+en kernel_chon=16: 1020 token, CE 2.9833, thay đổi -0.0038 ± 0.0082
+en kernel_chon=32: 1020 token, CE 2.9872, thay đổi -0.0000 ± 0.0000
+lệch lớn nhất trên 5483520 hàng Q4_K: 1.05e-07, trên 16450560 hàng Q5_K: 1.85e-07
+en kernel_chon= 0: 1020 token, CE 2.9872, thay đổi -0.0000 ± 0.0000

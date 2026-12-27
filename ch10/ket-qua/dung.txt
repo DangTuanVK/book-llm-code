@@ -1,0 +1,21 @@
+4096 hàng x 2048 cột. Sai lệch lớn nhất |y - y_64| / (||w|| ||x||)
+Q8_0 engine       | 1.60e-08 | 0 hàng lệch quá 1e-6
+Q6_K engine       | 8.20e-09 | 0 hàng lệch quá 1e-6
+Q5_K engine       | 1.25e-07 | 0 hàng lệch quá 1e-6
+Q4_K engine       | 1.14e-07 | 0 hàng lệch quá 1e-6
+IQ4_XS engine     | 1.34e-08 | 0 hàng lệch quá 1e-6
+Q4_0 engine       | 2.32e-07 | 0 hàng lệch quá 1e-6
+Q8_0 dich_128     | 1.32e-07 | 0 hàng lệch quá 1e-6
+Q8_0 dich_128_512 | 1.22e-07 | 0 hàng lệch quá 1e-6
+Q8_0 tra_bang     | 1.55e-08 | 0 hàng lệch quá 1e-6
+Q5_K viet_lai     | 1.10e-07 | 0 hàng lệch quá 1e-6
+Q4_K viet_lai     | 1.30e-07 | 0 hàng lệch quá 1e-6
+Q6_K khoi_32      | 1.80e-08 | 0 hàng lệch quá 1e-6
+
+Bốn khối 32, w cùng một mã, x cùng một mã, bước 1
+w = -128, x = -127: đúng   2080768 | engine   2064512 | dich_128   2080768 | llama.cpp (w, x)   2080768
+w = -128, x =  127: đúng  -2080768 | engine  -2064512 | dich_128  -2080768 | llama.cpp (w, x)  -2080768
+w = -127, x = -127: đúng   2064512 | engine   2064512 | dich_128   2064512 | llama.cpp (w, x)   2064512
+w = -127, x =  127: đúng  -2064512 | engine  -2064512 | dich_128  -2064512 | llama.cpp (w, x)  -2064512
+w =  127, x = -127: đúng  -2064512 | engine  -2064512 | dich_128  -2064512 | llama.cpp (w, x)  -2064512
+w =  127, x =  127: đúng   2064512 | engine   2064512 | dich_128   2064512 | llama.cpp (w, x)   2064512

@@ -1,0 +1,10 @@
+vpdpbusd     ymm  độ trễ 5.00  lệnh mỗi chu kỳ 1.84
+vpdpbusd     zmm  độ trễ 5.43  lệnh mỗi chu kỳ 1.77
+vfmadd231ps  ymm  độ trễ 4.00  lệnh mỗi chu kỳ 1.99
+vfmadd231ps  zmm  độ trễ 4.00  lệnh mỗi chu kỳ 1.98
+vpmaddubsw   ymm  độ trễ --    lệnh mỗi chu kỳ 2.00
+vpmaddwd     ymm  độ trễ --    lệnh mỗi chu kỳ 2.00
+vpaddd       ymm  độ trễ --    lệnh mỗi chu kỳ 3.00
+vpsignb      ymm  độ trễ --    lệnh mỗi chu kỳ 2.00
+vpshufb      ymm  độ trễ --    lệnh mỗi chu kỳ 2.00
+vpmulld      ymm  độ trễ --    lệnh mỗi chu kỳ 1.00
