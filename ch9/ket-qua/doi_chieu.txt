@@ -1,0 +1,4 @@
+per_layer_token_embd.weight [128, 160003584] kiểu 8
+256 hàng Engram: SNR 45.5 dB, rms 0.2477, |x| lớn nhất 1.016
+tầng 3: 120 token, trùng cả tám chuyên gia 0.983, trùng 0.9979 số chuyên gia; trọng số lệch tối đa 0.0013, cổng dùng chung lệch tối đa 0.0000; khoảng cách logit lớn nhất của chuyên gia chọn khác 0.0072
+tầng 23: 120 token, trùng cả tám chuyên gia 0.908, trùng 0.9885 số chuyên gia; trọng số lệch tối đa 0.0015, cổng dùng chung lệch tối đa 0.0000; khoảng cách logit lớn nhất của chuyên gia chọn khác 0.0079

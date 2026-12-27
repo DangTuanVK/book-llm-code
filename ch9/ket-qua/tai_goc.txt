@@ -1,0 +1,5 @@
+model.language_model.layers.3.mlp.gate.weight [256, 2048] BF16
+model.language_model.layers.3.mlp.shared_expert_gate.weight [1, 2048] BF16
+model.language_model.layers.23.mlp.gate.weight [256, 2048] BF16
+model.language_model.layers.23.mlp.shared_expert_gate.weight [1, 2048] BF16
+256 hàng Engram, bảng con đầu và cuối: 0 127

@@ -1,0 +1,5 @@
+kiểu 8, 136 byte mỗi hàng
+16 hàng, một lô:               trung vị 0.349 ms, 90% 0.399, 99% 0.466, lớn nhất 0.523
+đọc lại đúng 16 hàng đó: trung vị 0.349 ms, 90% 0.400, 99% 2.556, lớn nhất 2.712
+16 hàng, lần lượt từng hàng: trung vị 2.486 ms, 90% 2.701, 99% 2.890, lớn nhất 2.890
+8 token, một lô 128 hàng:      trung vị 2.447 ms, 90% 2.505, 99% 2.598, lớn nhất 2.598

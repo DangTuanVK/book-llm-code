@@ -1,0 +1,18 @@
+gửi yêu cầu đọc Engram, B = 1 hàng [9099422, 11480803, 26399629, 33825922, 40884038, 50040723, 60718268, 75471548, 89441606, 93962207, 102222825, 119876381, 121298804, 137535089, 144108711, 155630898]
+#0 src/qwen4_kernels.hpp:178
+#1 src/qwen4_kernels.hpp:209
+#2 src/qwen4_moe_runtime.hpp:1010
+#3 tools/dynamic_engram_cli.cpp:1107
+tầng 0: 8:0.0141 119:0.0100 100:0.0091 128:0.0088 93:0.0073 116:0.0071 202:0.0070 223:0.0070
+chờ và giải nén Engram, sau 1 lần chọn chuyên gia
+trộn Engram: conv_kernel = 4 dilation = 3 t_ple_key = 2
+#0 src/qwen4_kernels.hpp:771
+#1 src/qwen4_moe_runtime.hpp:1040
+#2 tools/dynamic_engram_cli.cpp:1107
+tầng 1: 240:0.0117 67:0.0109 14:0.0077 138:0.0070 255:0.0068 190:0.0067 144:0.0066 118:0.0064
+tầng 19: 2:0.0890 217:0.0354 107:0.0113 123:0.0103 250:0.0092 255:0.0089 111:0.0078 21:0.0077
+tầng 39: 251:0.0177 200:0.0168 65:0.0159 204:0.0139 188:0.0124 182:0.0102 7:0.0097 53:0.0089
+lớp đầu ra: k_cand = 1024 sau 1320 lần chọn chuyên gia
+#0 src/lm_head_1bit_sieve.hpp:276
+#1 src/qwen4_moe_runtime.hpp:1549
+#2 tools/dynamic_engram_cli.cpp:1107

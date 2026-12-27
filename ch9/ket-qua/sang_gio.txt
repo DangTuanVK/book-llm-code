@@ -1,0 +1,6 @@
+1 luồng: đầy đủ 43.650 ms, điểm 1 bit 5.512 ms, sàng K = 64 6.909 ms, sàng K = 256 6.886 ms, sàng K = 1024 7.181 ms, sàng K = 4096 9.563 ms, sàng K = 16384 24.510 ms
+4 luồng: đầy đủ 12.140 ms, điểm 1 bit 1.446 ms, sàng K = 64 2.282 ms, sàng K = 256 2.290 ms, sàng K = 1024 2.359 ms, sàng K = 4096 2.655 ms, sàng K = 16384 4.049 ms
+24 luồng: đầy đủ 4.419 ms, điểm 1 bit 0.359 ms, sàng K = 64 1.597 ms, sàng K = 256 1.617 ms, sàng K = 1024 1.638 ms, sàng K = 4096 1.876 ms, sàng K = 16384 2.759 ms
+1 luồng: đầy đủ 43.559 ms, điểm 1 bit 5.505 ms, sàng K = 64 6.903 ms, sàng K = 256 6.879 ms, sàng K = 1024 7.212 ms, sàng K = 4096 8.337 ms, sàng K = 16384 12.462 ms
+4 luồng: đầy đủ 21.202 ms, điểm 1 bit 1.627 ms, sàng K = 64 2.542 ms, sàng K = 256 2.509 ms, sàng K = 1024 2.584 ms, sàng K = 4096 3.037 ms, sàng K = 16384 8.136 ms
+24 luồng: đầy đủ 4.467 ms, điểm 1 bit 0.353 ms, sàng K = 64 1.597 ms, sàng K = 256 1.610 ms, sàng K = 1024 1.650 ms, sàng K = 4096 1.884 ms, sàng K = 16384 2.772 ms
