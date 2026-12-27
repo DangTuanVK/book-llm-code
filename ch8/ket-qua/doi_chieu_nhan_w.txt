@@ -1,0 +1,13 @@
+# Biến thể sai: RMSNorm nhân với w thay cho 1 + w trong doi_chieu.cpp
+văn bản 0
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 124210 / 327680 (37.91%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 0.9644 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 163040 / 327680 (49.76%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 1.2530 khoảng điểm (cao nhất - ngưỡng)
+văn bản 1
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 126125 / 327680 (38.49%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 1.0293 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 159079 / 327680 (48.55%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 1.2315 khoảng điểm (cao nhất - ngưỡng)
+văn bản 2
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 128170 / 327680 (39.11%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 0.9184 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 158019 / 327680 (48.22%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 1.3554 khoảng điểm (cao nhất - ngưỡng)
+văn bản 3
+tầng 3: 640 vị trí; khối engine chọn khác bản 64 bit: 127768 / 327680 (38.99%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 1.0659 khoảng điểm (cao nhất - ngưỡng)
+tầng 23: 640 vị trí; khối engine chọn khác bản 64 bit: 167808 / 327680 (51.21%); số vị trí trùng hết 0; khối sai kém ngưỡng nhiều nhất 1.3318 khoảng điểm (cao nhất - ngưỡng)

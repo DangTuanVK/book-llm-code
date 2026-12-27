@@ -1,0 +1,3 @@
+đúng đoạn: 552 câu | tiếng của câu hỏi có trong đoạn đúng 67.3% | BM25 chọn đúng 542 câu
+sai đoạn: 204 câu | tiếng của câu hỏi có trong đoạn đúng 43.2% | BM25 chọn đúng 121 câu
+không có kết quả: 144 câu | tiếng của câu hỏi có trong đoạn đúng 39.6% | BM25 chọn đúng 112 câu

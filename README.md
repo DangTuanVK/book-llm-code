@@ -16,11 +16,11 @@ tính từ thư mục gốc của kho sách. Sách đang được viết, nên k
 | `ch8/` | Attention thưa QSA và KV cache: ví dụ tính tay, đối chiếu bộ chỉ mục với trọng số gốc, thay cách chọn token và số bit, đo thời gian theo độ dài |
 | `ch9/` | MoE, Engram và đầu ra: hàm băm, thống kê chuyên gia, thay từng thành phần, đọc SSD, phép sàng 1 bit |
 | `ch10/` | Kernel SIMD: đo độ trễ của lệnh, các bước tối ưu một tích vô hướng, kernel Q4_K, Q5_K, Q6_K và BF16 viết lại, kiểm tính đúng, đo trên cả mô hình |
-| `ch11/` | Đa luồng và I/O: chi phí của vùng song song, ba cách chia khối MoE, NUMA, nhiều vector trong một lần đọc, đọc SSD, mô phỏng cache chuyên gia, dự đoán thời gian một token |
+| `ch11/` | Đa luồng và I/O: chi phí của vùng song song, ba cách chia khối MoE, NUMA, nhiều vector trong một lần đọc, đọc SSD, mô phỏng cache chuyên gia, dự đoán thời gian một token, nút NUMA chứa trang của tệp trọng số |
 | `ch12/` | Nén 2-3 bit: ví dụ nhỏ tính tay, đọc lại nhật ký của tác giả, nén riêng từng loại ma trận, SNR đầu ra, tách sai số tích lũy trong trạng thái, tốc độ kernel tra bảng |
 | `ch13/` | Suy đoán token: ví dụ nhỏ tính tay, ghi token thật cùng nháp MTP trên tám loại yêu cầu, mô phỏng các chính sách suy đoán |
 | `ch14/` | Đo chất lượng: chấm điểm logit từ nhật ký, khoảng tin cậy, so sánh cặp, đo tốc độ và cổng chất lượng của các cấu hình, chạy trắc nghiệm tiếng Việt |
-| `ch15/` | Bộ nhớ người dùng: truy hồi của engine so với BM25, ghép KV có và không có trạng thái DeltaNet, tác dụng riêng của tệp `.engram_delta`, kho đoạn văn hư cấu để thử |
+| `ch15/` | Bộ nhớ người dùng: truy hồi của engine so với BM25, ghép KV có và không có trạng thái DeltaNet, tác dụng riêng của tệp `.engram_delta`, kho đoạn văn hư cấu để thử, phân tích các câu truy hồi sai |
 | `phuluc/` | Kiểm mã trích, sinh bảng tra mã nguồn (`bang_tra.py`) và dựng một chương (cần kho sách) |
 
 ## Chuẩn bị

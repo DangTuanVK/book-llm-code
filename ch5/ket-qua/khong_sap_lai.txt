@@ -1,0 +1,3 @@
+# L0.out so trực tiếp với tệp GGUF, KHÔNG sắp lại 32 đầu Value (bỏ khối 'if (l.ten == "L0.out")' trong do_sai_so.cpp); cột cuối là SNR
+tensor   đỉnh/rms    q8_0    q6_K    q5_K    q4_K  iq4_xs    q4_0    q3_K    q2_K   tệp GGUF (kiểu, SNR)
+L0.out       69.0   43.39   33.35   27.60   21.70   21.08   19.53   15.36    9.65   q8_0     -2.69
